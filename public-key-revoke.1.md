@@ -64,9 +64,3 @@ EXAMPLES
         virgil public-key-revoke -e *public_key_id* -a *card_id* -k private.key -d email:user1@domain.com
             -d email:user2@domain.com
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-create(1)`](../markdown/card-create.1.md),  
-[`public-key-revoke(1)`](../markdown/public-key-revoke.1.md)

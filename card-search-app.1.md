@@ -46,10 +46,3 @@ EXAMPLES
 2.  Return all application Card:
 
         virgil card-search-app -c "*" -o all_app_cards/
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-create(1)`](../markdown/card-create.1.md),  
-[`card-get(1)`](../markdown/card-get.1.md)

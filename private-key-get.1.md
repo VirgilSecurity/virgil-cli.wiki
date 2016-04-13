@@ -43,10 +43,3 @@ EXAMPLES
 
         virgil private-key-get -a *card_id* -f validated_identity.txt -o private.vkey
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`keygen(1)`](../markdown/keygen.1.md),  
-[`private-key-add(1)`](../markdown/private-key-add.1.md),  
-[`identity-confirm(1)`](../markdown/identity-confirm.1.md)

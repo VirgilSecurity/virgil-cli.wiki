@@ -46,8 +46,3 @@ EXAMPLES
 
         virgil key2pub -i private.key -o public.key -p STRONGPASS
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`keygen(1)`](../markdown/keygen.1.md)

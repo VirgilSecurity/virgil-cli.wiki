@@ -46,8 +46,3 @@ EXAMPLES
 
         virgil sign -i plain.txt -o plain.txt.sign -k private.key
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`verify(1)`](../markdown/verify.1.md)

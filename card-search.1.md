@@ -60,11 +60,3 @@ EXAMPLES
     card-id
 
         virgil card-search -d email:alice@gmail.com -u *user1_card_id* *user2_card_id*
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-create(1)`](../markdown/card-create.1.md),  
-[`card-get(1)`](../markdown/card-get.1.md),  
-[`card-sign(1)`](../markdown/card-sign.1.md)

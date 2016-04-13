@@ -27,12 +27,12 @@ infrastructure while staying anonymous. There is *no way* to turn a Card
 with an unconfirmed Identity into a Card with a confirmed Identity!
 
 Connections between Cards can be created. Model many-to-many is
-implemented in PKI. It means that we can have Cards with:  
-1. one Public Key and *different* Identities;  
-1. one Public Key and *one* identity;  
-1. different Public Keys and *different* Identities;  
-1. different Public Keys and *one* Identity;  
-1. one Public Key and *one* Identity connected with public-key-id;  
+implemented in PKI. It means that we can have Cards with:
+1. one Public Key and *different* Identities;
+1. one Public Key and *one* identity;
+1. different Public Keys and *different* Identities;
+1. different Public Keys and *one* Identity;
+1. one Public Key and *one* Identity connected with public-key-id;
 1. one Public Key and *different* identities connected with
 public-key-id.
 
@@ -94,10 +94,3 @@ EXAMPLES
     unconfirmed Identity by public-key-id
 
         virgil card-create -d email:anonim@gmail.com --public-key-id *public_key_id* -k private.key -o my_card.vcard
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`keygen(1)`](../markdown/keygen.1.md),  
-[`identity-confirm(1)`](../markdown/identity-confirm.1.md)

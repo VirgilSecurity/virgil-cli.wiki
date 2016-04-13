@@ -50,10 +50,3 @@ EXAMPLES
 1.  Alice is signing Bob's Card:
 
     virgil card-sign -s alice.vcard -b bob.vcard -k alice/private.key
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-unsign(1)`](../markdown/card-unsign.1.md),  
-[`card-search(1)`](../markdown/card-search.1.md)

@@ -19,9 +19,9 @@ encrypted data came from you. After entering your email
 *confirmation\_code* will be sent to you, you have to enter it to
 receive a validated-identity. **validated-identity** consists of
 *validation\_token* and your Identity. It is required for the following
-operations:  
-1. create a Card with a confirmed Identity;  
-1. revoke a Card, a group of Cards;  
+operations:
+1. create a Card with a confirmed Identity;
+1. revoke a Card, a group of Cards;
 1. get a Private key from the Private Keys Service.
 
 OPTIONS
@@ -88,10 +88,3 @@ EXAMPLES
 
         virgil identity-confirm  --action-id *action_id* --confirmation-code *code* -o alice/validated-identity.txt
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-create(1)`](../markdown/card-create.1.md),  
-[`card-revoke(1)`](../markdown/card-revoke.1.md),  
-[`private-key-get(1)`](../markdown/private-key-get.1.md)

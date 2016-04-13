@@ -88,8 +88,3 @@ EXAMPLES
 
         virgil encrypt -i plain.txt -o plain.txt.venc pubkey:public.key:ForBob
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`decrypt(1)`](../markdown/decrypt.1.md)

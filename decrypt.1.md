@@ -78,9 +78,3 @@ EXAMPLES
     \[id|vcard|email\]:
 
         virgil decrypt -i plain.txt.enc -o plain.txt -k private.key -r email:bob@domain.com
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`encrypt(1)`](../markdown/encrypt.1.md)

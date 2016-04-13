@@ -47,9 +47,3 @@ EXAMPLES
 1.  Alice unsigns Bob's Card:
 
         virgil card-unsign -s alice.vcard -z bob.vcard -k alice/private.vkey
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-sign(1)`](../markdown/card-sign.1.md)

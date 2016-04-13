@@ -67,8 +67,3 @@ EXAMPLES
 
         virgil verify -i plain.txt -s plain.txt.sign -r pubkey:bob/public.key
 
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`sign(1)`](../markdown/sign.1.md)

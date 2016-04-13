@@ -57,11 +57,3 @@ EXAMPLES
     belongs to one of the Cards:
 
         virgil card-get -a *card_id* -e *public_key_id* -k private.key
-
-SEE ALSO
-========
-
-[`virgil(1)`](../markdown/virgil.1.md),  
-[`card-create(1)`](../markdown/card-create.1.md),  
-[`card-search(1)`](../markdown/card-search.1.md),  
-[`card-search-app(1)`](../markdown/card-search-app.1.md)
