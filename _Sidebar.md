@@ -1,4 +1,4 @@
-* [Quickstart](Quickstart)
+* [Quickstart](Home)
 * [virgil](virgil.1)
 
 * Base:
