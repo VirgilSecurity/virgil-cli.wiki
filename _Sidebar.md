@@ -1,5 +1,5 @@
 
-* [Quickstar](Quickstart.md)
+* [Quickstart](Quickstart)
 * [virgil](virgil.1)
 
 * Base:
