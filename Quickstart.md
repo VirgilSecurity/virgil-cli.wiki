@@ -2,23 +2,20 @@
 
 - [Quickstart](#quickstart)
 - [Motivation](#motivation)
-    - [Using virgil-cli without committing to services](#using-virgil-cli-without-committing-to-services)
+    - [Using virgil-cli with committing to services](#using-virgil-cli-with-committing-to-services)
         - [Generate Keys](#generate-keys)
-        - [Encrypt data](#encrypt-data)
-        - [Decrypt data](#decrypt-data)
-        - [Sign data](#sign-data)
-        - [Verify data](#verify-data)
-    - [Using virgil-cli with committing to services](#using-virgil-cli-wit-committing-to-services)
         - [Create a Virgil Card](#create-a-virgil-card)
-        - [Encrypt and decrypt data](#encrypt-and-decrypt)
-        - [Sign and verify data](#sign-and-verify)
+        - [Encrypt and decrypt data](#encrypt-and-decrypt-data)
+        - [Sign and verify data](#sign-and-verify-data)
+    - [Using virgil-cli without committing to services](#using-virgil-cli-without-committing-to-services)
+        - [Encrypt and decrypt data](#encrypt-and-decrypt-data)
+        - [Sign and verify data](#sign-and-verify-data)
 - [Build: Unix](#build-unix)
     - [Unix toolchain](#unix-toolchain)
     - [Unix build steps](#unix-build-steps)
 - [Build: Windows MSVC](#build-windows-msvc)
     - [Windows MSVC toolchain](#windows-msvc-toolchain)
     - [Windows MSVC build steps](#windows-msvc-build-steps)
-- [Manuals](#manuals)
 - [License](#license)
 - [Contacts](#contacts)
 
@@ -33,93 +30,100 @@ stack functionality:
 -   interact with Virgil Keys Service;
 -   interact with Virgil Private Keys Service.
 
+## Using virgil cli with committing to services
 
-## Using virgil-cli without committing to services
+Создадим двух пользователей Alice and Bob и покажем их коммуникацию между ними.
+mkdir alice
+mkdir bob
+
+Ниже представлен сценарий для Алисы, а именно [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
+Идентичным образом создаем для Боба.
 
 ### Generate Keys
 
-Generate Elliptic Curve Private Key or RSA Private Key.
+1.  Generate default [Private Key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#private-key)(Elliptic 384-bits NIST Curve).
+Вам будет предложено ввести пароль к Приватному ключу:
 
-1.  Generate Elliptic 384-bits NIST Curve Private Key(default):
+        virgil keygen -o alice/private.key
 
-        virgil keygen -o private.key
+1.  Extracted a [Public Key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#public-key) from the Private Key
 
-1.  Generate Elliptic Curve Private Key with password protection:
+        virgil key2pub -i private.key -o alice/public.key
 
-        virgil keygen -o private.key -p STRONGPASS
+### Create a [Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#virgil-card)
 
-1.  Generate Elliptic 521-bits NIST Curve Private Key:
+1. Confirming Identity.
 
-        virgil keygen -o private.key -e secp521r1
+        virgil identity-confirm -d email:alice@mailinator.com -o alice/validated-identity.txt
 
-1.  Generate RSA Private Key:
+1.  Create a Virgil Card:
 
-        virgil keygen -r rsa8192 -o private.key
-
-1.  Extracted a Public Key from the Private Key
-
-        virgil key2pub -i private.key -o public.key
+        virgil card-create -f alice/validated-identity.txt --public-key alice/public.key -k alice/private.key
+            -o alice/alice-vs.vcard
 
 
-### Encrypt data
+## Encrypt and decrypt data
+1. Encrypt.
+Алиса шифрует plain.txt для Боба. Чтобы зашифровать данные для Боба Алиса
+должна иметь Карточку Боба. Которую она может получить из Public Key Service указав email Боба.
+Encrypt data for Bob identified by email:
 
-    virgil encrypt -i plain.txt -o plain.txt.enc pubkey:alice-vs/public.key:ForAlice
+        virgil encrypt -i plain.txt -o plain.txt.enc email:bob@mailinator.com
 
-### Decrypt data
+1. Decrypt.
+Боб расшифровывает plain.txt.enc с помощью своего Private Key и Карточки.
+Bob decrypts the data on his side:
 
-    virgil decrypt -i plain.txt.enc -k alice-vs/private.key -r id:ForAlice
+        virgil decrypt -i plain.txt.enc -k bob/private.key -r vcard:bob/bob.vcard
 
-### Sign data
+## Sign and verify data
+1. Sign. Чтобы сделать подпись необходимо иметь Private Key.
+Alice signs data:
 
-    virgil sign -i plain.txt -o plain.txt.sign -k alice-vs/private.key
+        virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
 
-### Verify data
+1. Verify. Bob verifies Alice's signature. Чтобы проверить подпись ему необходимо иметь Карточку Alice.
+Которую он может получить из Public Key Service указав email Alice.
 
-    virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice-vs/public.key
+        virgil verify -i plain.txt -s plain.txt.sign -r email:alice@mailinator.com
+
 
 
 <br>
 
 
-## Using virgil-cli with committing to services
-
-### Create a Virgil Card
-
-1. Confirming Identity:
-
-        virgil identity-confirm -d email:alice-vs@mailinator.com -o alice-vs/validated-identity.txt
-
-1.  Create a Virgil Card:
-
-        virgil card-create -f alice-vs/validated-identity.txt --public-key alice-vs/public.key -k alice-vs/private.key -o alice-vs/alice-vs.vcard
+## Using virgil-cli without committing to services
 
 
 ## Encrypt and decrypt data
-1. Encrypt
-Encrypt data for Bob identified by email:
+1. Encrypt.
+Алиса шифрует plain.txt для Боба. Чтобы зашифровать данные для Боба Алиса
+должна иметь Public Key + recipient identifier Боба.
+pubkey - аргумент, который содержит Public Key и recipient identifier.
+recipient identifier - выступает plain text, задача которого создать
+ассоциацию c Public Key.
+Encrypt data for Bob :
 
-        virgil encrypt -i plain.txt -o plain.txt.enc email:bob-vs@mailinator.com
+        virgil encrypt -i plain.txt -o plain.txt.enc pubkey:bob/public.key:ForBob
 
 1. Decrypt
+Боб расшифровывает plain.txt.enc с помощью своего Private Key and recipient identifier, который ему сообщит
+Алиса.
 Bob decrypts the data on his side:
 
-        virgil decrypt -i plain.txt.enc -k bob-vs/private.key -r vcard:bob-vs/bob-vs.vcard
+        virgil decrypt -i plain.txt.enc -k alice/private.key -r id:ForBob
 
-1.  Encrypt for multiple recipients.
-    Encrypt data for Bob and Tom identified by emails:
+## Sign and verify data
+1. Sign. Bob  signs data:
 
-        virgil encrypt -i plain.txt -o plain.txt.enc email:bob-vs@mailinator.com email:tom-vs@mailinator.com
+        virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
 
-## Sign and verify
-1. Sign. Alice signs data
+1. Verify. Bob verifies Alice's signature. Чтобы проверить подпись ему необходимо иметь Public Key Alice.
 
-        virgil sign -i plain.txt -o plain.txt.sign -k alice-vs/private.key
+        virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
 
-1. Verify. Bob verifies Alice's signature
-
-        virgil verify -i plain.txt -s plain.txt.sign -r email:alice-vs@mailinator.com
 
 ## Build Unix
 
@@ -128,30 +132,31 @@ Bob decrypts the data on his side:
 *   [Git](http://git-scm.com/) (accessible in command prompt).
 *   [libcurl](http://curl.haxx.se/libcurl/).
 
+
 ### Unix build steps
 1.   Open terminal
 
 1.   Clone project
 
-        git clone https://github.com/VirgilSecurity/virgil-cli.git
+            git clone https://github.com/VirgilSecurity/virgil-cli.git
 
 1.   Go to the project's folder.
 
-        cd virgil-cli
+            cd virgil-cli
 
 1.   Checkout specific branch if needed.
 
 1.   Create folder for the build purposes and go to it
 
-        mkdir build && cd build
+            mkdir build && cd build
 
 1.   Configure, build, and install
 
-        cmake .. && make && make install
+            cmake .. && make && make install
 
 1.   Check instalation
 
-        virgil --version
+            virgil --version
 
 
 ## Build Windows MSVC
@@ -164,37 +169,33 @@ Bob decrypts the data on his side:
 
 
 ### Windows MSVC build steps
+
 1.   Open `Visual Studio Command Prompt`
 
 1.   Clone project
 
-        git clone https://github.com/VirgilSecurity/virgil-cli.git
+            git clone https://github.com/VirgilSecurity/virgil-cli.git
 
 1.   Go to the project's folder.
 
-        cd virgil-cli
+            cd virgil-cli
 
 1.   Checkout specific branch if needed.
 
 1.   Create folder for the build purposes and go to it
 
-        md build
-        cd build
+            mkdir build
+            cd build
 
 1.   Configure, build, and make installer
 
-        cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
-        nmake
-        nmake package
+            cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
+            nmake
+            nmake package
 
 1.   Check installer under `build` directory
 
-        dir /B | findstr /R /C:"virgil-cli-*"
-
-
-## Manuals
-See manual pages [here](doc/markdown/virgil.1.md).
-
+            dir /B | findstr /R /C:"virgil-cli-*"
 
 ## License
 BSD 3-Clause. See [LICENSE](https://github.com/VirgilSecurity/virgil-cli/blob/master/LICENSE) for details.
