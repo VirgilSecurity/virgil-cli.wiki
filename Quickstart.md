@@ -32,9 +32,11 @@ stack functionality:
 
 ## Using virgil cli with committing to services
 
-Создадим двух пользователей Alice and Bob и покажем их коммуникацию между ними.
+Создадим двух пользователей Alice and Bob и покажем их коммуникацию между ними. 
+```
 mkdir alice
 mkdir bob
+```
 
 Ниже представлен сценарий для Алисы, а именно [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
 Идентичным образом создаем для Боба.
