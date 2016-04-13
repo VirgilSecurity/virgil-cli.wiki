@@ -1,7 +1,7 @@
 * [virgil](https://github.com/VirgilSecurity/virgil-cli/wiki/virgil)
 
 * Base:
-    - [encrypt](encrypt.1.md)
+    - [encrypt](encrypt.1)
     - [decrypt](decrypt.1.md)
     - [sign](sign.1.md)
     - [verify](verify.1.md)
