@@ -60,8 +60,7 @@ You will be asked to enter the Private key password:
 
 1.  Create a Virgil Card:
 
-        virgil card-create -f alice/validated-identity.txt --public-key alice/public.key -k alice/private.key
-            -o alice/alice-vs.vcard
+        virgil card-create -f alice/validated-identity.txt --public-key alice/public.key -k alice/private.key -o alice/alice.vcard
 
 
 ## Encrypt and decrypt data
