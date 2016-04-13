@@ -2,7 +2,7 @@
 * [virgil](virgil)
 
 * Base:
-    - [encrypt](encrypt.)
+    - [encrypt](encrypt.1)
     - [decrypt](decrypt)
     - [sign](sign)
     - [verify](verify)
