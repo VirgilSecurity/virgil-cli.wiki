@@ -101,26 +101,25 @@ Alice signs data:
 ## Encrypt and decrypt data
 1. Encrypt.
 Алиса шифрует plain.txt для Боба. Чтобы зашифровать данные для Боба Алиса
-должна иметь Public Key + recipient identifier Боба.
-pubkey - аргумент, который содержит Public Key и recipient identifier.
-recipient identifier - выступает plain text, задача которого создать
-ассоциацию c Public Key.
+должна иметь Public Key + recipient identifier Боба.  
+pubkey - аргумент, который содержит Public Key и recipient identifier.  
+recipient identifier - выступает plain text, задача которого создать  
+ассоциацию c Public Key.  
 Encrypt data for Bob :
 
         virgil encrypt -i plain.txt -o plain.txt.enc pubkey:bob/public.key:ForBob
 
 1. Decrypt
-Боб расшифровывает plain.txt.enc с помощью своего Private Key and recipient identifier, который ему сообщит
+Боб расшифровывает plain.txt.enc с помощью своего Private Key and recipient identifier, который ему сообщила
 Алиса.
 Bob decrypts the data on his side:
 
-        virgil decrypt -i plain.txt.enc -k alice/private.key -r id:ForBob
+        virgil decrypt -i plain.txt.enc -k bob/private.key -r id:ForBob
 
 ## Sign and verify data
-1. Sign. Bob  signs data:
+1. Sign. Bob signs data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
-
 
 1. Verify. Bob verifies Alice's signature. Чтобы проверить подпись ему необходимо иметь Public Key Alice.
 
