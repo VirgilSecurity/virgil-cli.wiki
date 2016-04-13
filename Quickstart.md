@@ -32,19 +32,19 @@ stack functionality:
 
 ## Using virgil cli with committing to services
 
-Создадим двух пользователей Alice and Bob и покажем их коммуникацию между ними. 
+Let's create two users Alice and Bob and demonstrate the communication between them.
 ```
 mkdir alice
 mkdir bob
 ```
 
-Ниже представлен сценарий для Алисы, а именно [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
-Идентичным образом создаем для Боба.
+Scenario for Alice is shown below, parlicularly [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
+The same actions are performed for Bob.
 
 ### Generate Keys
 
 1.  Generate default [Private Key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#private-key)(Elliptic 384-bits NIST Curve).
-Вам будет предложено ввести пароль к Приватному ключу:
+You will be asked to enter the Private key password:
 
         virgil keygen -o alice/private.key
 
@@ -66,27 +66,27 @@ mkdir bob
 
 ## Encrypt and decrypt data
 1. Encrypt.
-Алиса шифрует plain.txt для Боба. Чтобы зашифровать данные для Боба Алиса
-должна иметь Карточку Боба. Которую она может получить из Public Key Service указав email Боба.
+Alice encrypts plain.txt for Bob. Alice needs Bob's Card to encrypt some data for Bob. 
+She can get it from the Public Keys Service by indicating Bob's email. 
 Encrypt data for Bob identified by email:
 
         virgil encrypt -i plain.txt -o plain.txt.enc email:bob@mailinator.com
 
 1. Decrypt.
-Боб расшифровывает plain.txt.enc с помощью своего Private Key и Карточки.
+Bob decrypts plain.txt.enc with his Private key and his Card.
 Bob decrypts the data on his side:
 
         virgil decrypt -i plain.txt.enc -k bob/private.key -r vcard:bob/bob.vcard
 
 ## Sign and verify data
-1. Sign. Чтобы сделать подпись необходимо иметь Private Key.
+1. Sign. Private Key is required in order to make a signature.
 Alice signs data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
 
-1. Verify. Bob verifies Alice's signature. Чтобы проверить подпись ему необходимо иметь Карточку Alice.
-Которую он может получить из Public Key Service указав email Alice.
+1. Verify. Bob verifies Alice's signature. He needs Alice's Card to verify the signature. 
+It can be received from the Public Keys Service by indicating Alice's email.
 
         virgil verify -i plain.txt -s plain.txt.sign -r email:alice@mailinator.com
 
@@ -100,28 +100,26 @@ Alice signs data:
 
 ## Encrypt and decrypt data
 1. Encrypt.
-Алиса шифрует plain.txt для Боба. Чтобы зашифровать данные для Боба Алиса
-должна иметь Public Key + recipient identifier Боба.  
-pubkey - аргумент, который содержит Public Key и recipient identifier.  
-recipient identifier - выступает plain text, задача которого создать  
-ассоциацию c Public Key.  
+Alice encrypts plain.txt for Bob. Alice must have Bob's Public key + recipient's identifier
+in order to encrypt the data for Bob.
+pubkey - argument, which contains Public Key and recipient's identifier.
+recipient's identifier - is plain text, which is needed for the Public key association. 
 Encrypt data for Bob :
 
         virgil encrypt -i plain.txt -o plain.txt.enc pubkey:bob/public.key:ForBob
 
 1. Decrypt
-Боб расшифровывает plain.txt.enc с помощью своего Private Key and recipient identifier, который ему сообщила
-Алиса.
+Bob decrypts plain.txt.enc using his Private Key and recipient's identifier, which has been provided by Alice. 
 Bob decrypts the data on his side:
 
         virgil decrypt -i plain.txt.enc -k bob/private.key -r id:ForBob
 
 ## Sign and verify data
-1. Sign. Bob signs data:
+1. Sign. Bob signs the data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
-1. Verify. Bob verifies Alice's signature. Чтобы проверить подпись ему необходимо иметь Public Key Alice.
+1. Verify. Bob verifies Alice's signature. He must have Alice's Public key to verify the signature. 
 
         virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
 
@@ -151,11 +149,11 @@ Bob decrypts the data on his side:
 
             mkdir build && cd build
 
-1.   Configure, build, and install
+1.   Configure, build and install
 
             cmake .. && make && make install
 
-1.   Check instalation
+1.   Check installation
 
             virgil --version
 
@@ -188,7 +186,7 @@ Bob decrypts the data on his side:
             mkdir build
             cd build
 
-1.   Configure, build, and make installer
+1.   Configure, build and make installer
 
             cmake -G"NMake Makefiles" -DCMAKE_BUILD_TYPE=Release ..
             nmake
