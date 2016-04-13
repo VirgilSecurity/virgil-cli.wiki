@@ -1,3 +1,5 @@
+* [virgil](https://github.com/VirgilSecurity/virgil-cli/wiki/virgil)
+
 * Base:
     - encrypt
     - decrypt
