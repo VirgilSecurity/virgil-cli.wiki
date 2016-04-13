@@ -1,1 +1,1 @@
-[[virgil.1]](https://github.com/VirgilSecurity/virgil-cli/blob/v2.0.0/doc/pandoc/virgil.1.pandoc)
+[virgil.1](https://github.com/VirgilSecurity/virgil-cli/blob/v2.0.0/doc/markdown/virgil.1.md)
