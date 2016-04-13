@@ -10,7 +10,7 @@
     - [key2pub](key2pub.1)
 
 * Identity:
-    - [identity-verify]()
+    - [identity-verify](identity-verify.1)
     - [identity-confirm](identity-confirm.1)
     - [identity-valid](identity-valid.1)
 
