@@ -1,34 +1,33 @@
-
 * [Quickstart](Quickstart)
-* [virgil](virgil.1)
+* [virgil](virgil)
 
 * Base:
-    - [encrypt](encrypt.1)
-    - [decrypt](decrypt.1)
-    - [sign](sign.1)
-    - [verify](verify.1)
-    - [keygen](keygen.1)
-    - [key2pub](key2pub.1)
+    - [encrypt](encrypt)
+    - [decrypt](decrypt)
+    - [sign](sign)
+    - [verify](verify)
+    - [keygen](keygen)
+    - [key2pub](key2pub)
 
 * Identity:
     - [identity-verify]()
-    - [identity-confirm](identity-confirm.1)
-    - [identity-valid](identity-valid.1)
+    - [identity-confirm](identity-confirm)
+    - [identity-valid](identity-valid)
 
 * Cards:
-    - [card-create](card-create.1)
-    - [card-get](card-get.1)
+    - [card-create](card-create)
+    - [card-get](card-get)
     - [card-search](card-search)
-    - [card-search-app](card-search-app.1)
-    - [card-sign](card-sign.1)
-    - [card-unsign](card-unsign.1)
-    - [card-revoke](card-revoke.1)
+    - [card-search-app](card-search-app)
+    - [card-sign](card-sign)
+    - [card-unsign](card-unsign)
+    - [card-revoke](card-revoke)
 
 * Public key:
-    - [public-key-del](public-key-del.1)
-    - [public-key-get](public-key-get.1)
+    - [public-key-del](public-key-del)
+    - [public-key-get](public-key-get)
 
 * Private key:
-    - [private-key-add](private-key-add.1)
-    - [private-key-del](private-key-del.1)
-    - [private-key-get](private-key-get.1)
+    - [private-key-add](private-key-add)
+    - [private-key-del](private-key-del)
+    - [private-key-get](private-key-get)
