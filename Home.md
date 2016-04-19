@@ -50,7 +50,7 @@ You will be asked to enter the Private key password:
 
 1.  Extracted a [Public Key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#public-key) from the Private Key
 
-        virgil key2pub -i private.key -o alice/public.key
+        virgil key2pub -i alice/private.key -o alice/public.key
 
 ### Create a [Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#virgil-card)
 
