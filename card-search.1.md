@@ -12,8 +12,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Search for Cards by email using filters: 1. by signed Cards with
-*signed-card-id*; 1. including Cards with an unconfirmed Identity into
+Search for Cards by email using filters:
+ 
+1. by signed Cards with
+*signed-card-id*; 
+1. including Cards with an unconfirmed Identity into
 the search.
 
 OPTIONS
