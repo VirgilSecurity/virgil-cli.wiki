@@ -47,7 +47,7 @@ OPTIONS
 
      Format:
 
-     [password|id|vcard|email|pubkey]:<value*
+     [password|id|vcard|email|pubkey]:<value>
 
      where:
 
