@@ -38,7 +38,7 @@ mkdir alice
 mkdir bob
 ```
 
-Scenario for Alice is shown below, parlicularly [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
+Scenario for Alice is shown below, particularly [Generate Keys](#generate-keys) and [Create a Virgil Card](#create-a-virgil-card).
 The same actions are performed for Bob.
 
 ### Generate Keys
