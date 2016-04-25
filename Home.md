@@ -116,7 +116,7 @@ Bob decrypts the data on his side:
 ## Sign and verify data
 1. Sign. Bob signs the data:
 
-        virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
+        virgil sign -i plain.txt -o plain.txt.sign -k bob/private.key
 
 1. Verify. Bob verifies Alice's signature. He must have Alice's Public key to verify the signature.
 
