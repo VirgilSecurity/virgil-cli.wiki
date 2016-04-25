@@ -78,13 +78,15 @@ Bob decrypts the data on his side:
         virgil decrypt -i plain.txt.enc -k bob/private.key -r vcard:bob/bob.vcard
 
 ## Sign and verify data
-1. Sign. Private Key is required in order to make a signature.
+1. Sign. 
+Private Key is required in order to make a signature.
 Alice signs data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
 
-1. Verify. Bob verifies Alice's signature. He needs Alice's Card to verify the signature.
+1. Verify. 
+Bob verifies Alice's signature. He needs Alice's Card to verify the signature.
 It can be received from the Public Keys Service by indicating Alice's email.
 
         virgil verify -i plain.txt -s plain.txt.sign -r email:alice@mailinator.com
@@ -99,26 +101,27 @@ It can be received from the Public Keys Service by indicating Alice's email.
 
 ## Encrypt and decrypt data
 1. Encrypt.
-Alice encrypts plain.txt for Bob. Alice must have Bob's Public key + recipient's identifier
-in order to encrypt the data for Bob.
+Alice encrypts plain.txt for Bob. Alice must have Bob's Public key + recipient's identifier in order to encrypt the data for Bob.
 pubkey is an argument, which contains Public Key and recipient's identifier.
 recipient's identifier is a plain text, which is needed for the Public key association.
-Encrypt data for Bob :
+Encrypt data for Bob:
 
         virgil encrypt -i plain.txt -o plain.txt.enc pubkey:bob/public.key:ForBob
 
-1. Decrypt
+1. Decrypt.
 Bob decrypts plain.txt.enc using his Private Key and recipient's identifier, which has been provided by Alice.
 Bob decrypts the data on his side:
 
         virgil decrypt -i plain.txt.enc -k bob/private.key -r id:ForBob
 
 ## Sign and verify data
-1. Sign. Alice signs the data:
+1. Sign. 
+Alice signs the data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
-1. Verify. Bob verifies Alice's signature. He must have Alice's Public key to verify the signature.
+1. Verify. 
+Bob verifies Alice's signature. He must have Alice's Public key to verify the signature.
 
         virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
 
