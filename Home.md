@@ -101,8 +101,8 @@ It can be received from the Public Keys Service by indicating Alice's email.
 1. Encrypt.
 Alice encrypts plain.txt for Bob. Alice must have Bob's Public key + recipient's identifier
 in order to encrypt the data for Bob.
-pubkey - argument, which contains Public Key and recipient's identifier.
-recipient's identifier - is plain text, which is needed for the Public key association.
+pubkey is an argument, which contains Public Key and recipient's identifier.
+recipient's identifier is a plain text, which is needed for the Public key association.
 Encrypt data for Bob :
 
         virgil encrypt -i plain.txt -o plain.txt.enc pubkey:bob/public.key:ForBob
