@@ -86,5 +86,5 @@ EXAMPLES
 4.  Alice encrypts the data with a combination of Public Key +
     recipient-id:
 
-        virgil encrypt -i plain.txt -o plain.txt.venc pubkey:public.key:ForBob
+        virgil encrypt -i plain.txt -o plain.txt.venc pubkey:alice/public.key:ForBob
 
