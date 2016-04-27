@@ -39,7 +39,7 @@ OPTIONS
     -r *arg*,  --recipient *arg*
      (required)  Recipient defined in format:
 
-     [password|id|vcard|email]:<value*
+     [password|id|vcard|email]:<value>
 
      where:
 
