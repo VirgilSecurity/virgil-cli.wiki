@@ -72,7 +72,7 @@ EXAMPLES
 
 1.  Decrypt data for user identified by password:
 
-        virgil decrypt -i plain.txt.enc -o plain.txt -k private.key -r password:strong_password
+        virgil decrypt -i plain.txt.enc -o plain.txt -r password:strong_password
 
 2.  Decrypt data for Bob identified by his Public Key + recipient-id
     \[id|vcard|email\]:
