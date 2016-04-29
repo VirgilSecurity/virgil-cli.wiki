@@ -33,7 +33,7 @@ OPTIONS
     -r *arg*,  --recipient *arg*
      (required)  Recipient defined in format:
 
-     [id|vcard|pubkey]:<value*
+     [id|vcard|pubkey]:<value>
 
      where:
 
