@@ -62,8 +62,8 @@ OPTIONS
 EXAMPLES
 ========
 
-        virgil verify -i plain.txt -s plain.txt.sign -r email:bob@gmail.com
-
+        virgil verify -i plain.txt -s plain.txt.sign -r id:ForBob
+        
+        virgil verify -i plain.txt -s plain.txt.sign -r vcard:bob.vcard
 
         virgil verify -i plain.txt -s plain.txt.sign -r pubkey:bob/public.key
-
