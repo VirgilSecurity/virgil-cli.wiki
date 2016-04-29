@@ -62,7 +62,7 @@ OPTIONS
 EXAMPLES
 ========
 
-        virgil verify -i plain.txt -s plain.txt.sign -r id:ForBob
+        virgil verify -i plain.txt -s plain.txt.sign -r id:7bf419f6-93c0-4095-8e19-b1ee11f8840f
         
         virgil verify -i plain.txt -s plain.txt.sign -r vcard:bob.vcard
 
