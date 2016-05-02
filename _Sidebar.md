@@ -19,8 +19,6 @@
     - [card-get](card-get.1)
     - [card-search](card-search.1)
     - [card-search-app](card-search-app.1)
-    - [card-sign](card-sign.1)
-    - [card-unsign](card-unsign.1)
     - [card-revoke](card-revoke.1)
 
 * Public key:
