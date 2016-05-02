@@ -86,10 +86,9 @@ Alice signs data:
 
 
 1. Verify. 
-Bob verifies Alice's signature. He needs Alice's Card to verify the signature.
-It can be received from the Public Keys Service by indicating Alice's email.
+Bob verifies Alice's signature. He must have Alice's Public key to verify the signature.
 
-        virgil verify -i plain.txt -s plain.txt.sign -r email:alice@mailinator.com
+        virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
 
 
 
