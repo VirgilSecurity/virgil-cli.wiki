@@ -12,7 +12,7 @@
 * Identity:
     - [identity-verify](identity-verify.1)
     - [identity-confirm](identity-confirm.1)
-    - [identity-valid](identity-valid.1)
+    - [identity-validate](identity-valid.1)
 
 * Cards:
     - [card-create](card-create.1)
