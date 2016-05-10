@@ -54,28 +54,24 @@ You will be asked to enter the Private key password:
 
 ### Create a [Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Entities#virgil-card)
 
-1. Confirming Identity.
+1.  Create a Global Virgil Card:
 
-        virgil identity-confirm -d email:alice@mailinator.com -o alice/validated-identity.txt
-
-1.  Create a Virgil Card:
-
-        virgil card-create -f alice/validated-identity.txt --public-key alice/public.key -k alice/private.key -o alice/alice.vcard
+        virgil card-create-global -d alice@domain.com --public-key alice/public.key -k alice/private.key -o alice/alice.vcard
 
 
 ## Encrypt and decrypt data
 1. Encrypt.
-Alice encrypts plain.txt for Bob. Alice needs Bob's Card to encrypt some data for Bob.
-She can get it from the Public Keys Service by indicating Bob's email.
-Encrypt data for Bob identified by email:
+Bob encrypts plain.txt for Alice. Bob needs Alice Gli Card to encrypt some data for Alice.
+He can get it from the Public Keys Service by indicating Alice email.
+Encrypt data for Alice identified by email:
 
-        virgil encrypt -i plain.txt -o plain.txt.enc email:bob@mailinator.com
+        virgil encrypt -i plain.txt -o plain.txt.enc email:alice@domain.com
 
 1. Decrypt.
-Bob decrypts plain.txt.enc with his Private key and his Card.
-Bob decrypts the data on his side:
+Alice decrypts plain.txt.enc with here Private key and here Card.
+Alice decrypts the data on his side:
 
-        virgil decrypt -i plain.txt.enc -k bob/private.key -r vcard:bob/bob.vcard
+        virgil decrypt -i plain.txt.enc -k alice/private.key -r vcard:alice/alice.vcard
 
 ## Sign and verify data
 1. Sign. 
@@ -84,13 +80,12 @@ Alice signs data:
 
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
-
 1. Verify. 
-Bob verifies Alice's signature. He must have Alice's Public key to verify the signature.
+Bob verifies Alice's signature. He must have Alice's Global Virgil Card to verify the signature.
 
-        virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
-
-
+        mkdir alice-domain        
+        virgil card-search-global -e alice@domain.com -o alice-domain/
+        virgil verify -i plain.txt -s plain.txt.sign -r vcard:alice-domain/alice.vcard
 
 <br>
 
@@ -130,8 +125,15 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 ###  Unix toolchain
 *   [CMake](http://www.cmake.org/) (accessible in command prompt). Minimum version: 3.2.
 *   [Git](http://git-scm.com/) (accessible in command prompt).
-*   [libcurl](http://curl.haxx.se/libcurl/).
+*   [libcurl + SSL](http://curl.haxx.se/libcurl/)
 
+For Ubuntu (package libcurl4-openssl-dev):
+
+        apt-get -y install git build-essential libcurl4-openssl-dev
+
+For Mac OS X:
+
+        brew install curl --with-openssl
 
 ### Unix build steps
 1.   Open terminal
