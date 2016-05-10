@@ -148,6 +148,8 @@ For Mac OS X:
 
 1.   Checkout specific branch if needed.
 
+            git checkout release
+
 1.   Create folder for the build purposes and go to it
 
             mkdir build && cd build
@@ -183,6 +185,8 @@ For Mac OS X:
             cd virgil-cli
 
 1.   Checkout specific branch if needed.
+
+            git checkout release
 
 1.   Create folder for the build purposes and go to it
 
