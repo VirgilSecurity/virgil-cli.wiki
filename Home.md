@@ -61,15 +61,15 @@ You will be asked to enter the Private key password:
 
 ## Encrypt and decrypt data
 1. Encrypt.
-Bob encrypts plain.txt for Alice. Bob needs Alice Gli Card to encrypt some data for Alice.
+Bob encrypts plain.txt for Alice. Bob needs Alice Global Card to encrypt some data for Alice.
 He can get it from the Public Keys Service by indicating Alice email.
 Encrypt data for Alice identified by email:
 
         virgil encrypt -i plain.txt -o plain.txt.enc email:alice@domain.com
 
 1. Decrypt.
-Alice decrypts plain.txt.enc with here Private key and here Card.
-Alice decrypts the data on his side:
+Alice decrypts plain.txt.enc with her Private key and her Card.
+Alice decrypts the data on her side:
 
         virgil decrypt -i plain.txt.enc -k alice/private.key -r vcard:alice/alice.vcard
 
