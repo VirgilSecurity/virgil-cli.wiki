@@ -146,7 +146,7 @@ For Mac OS X:
 
             cd virgil-cli
 
-1.   Checkout specific branch if needed.
+1.   Checkout specific branch.
 
             git checkout release
 
