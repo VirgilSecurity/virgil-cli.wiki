@@ -8,18 +8,22 @@
     - [verify](verify.1)
     - [keygen](keygen.1)
     - [key2pub](key2pub.1)
+    - [hash](key2pub.1)
 
 * Identity:
     - [identity-verify](identity-verify.1)
-    - [identity-confirm](identity-confirm.1)
-    - [identity-validate](identity-valid.1)
+    - [identity-confirm-private](identity-confirm-private.1)
+    - [identity-confirm-global](identity-confirm-global.1)
+    - [identity-valid](identity-valid.1)
 
 * Cards:
-    - [card-create](card-create.1)
+    - [card-create-global](card-create-global.1)
+    - [card-create-private](card-create-private.1)
     - [card-get](card-get.1)
-    - [card-search](card-search.1)
-    - [card-search-app](card-search-app.1)
-    - [card-revoke](card-revoke.1)
+    - [card-search-global](card-search-global.1)
+    - [card-search-private](card-search-private.1)
+    - [card-revoke-global](card-revoke-global.1)
+    - [card-revoke-private](card-revoke-private.1)
 
 * Public key:
     - [public-key-del](public-key-del.1)

@@ -7,8 +7,8 @@ Service
 SYNOPSIS
 ========
 
-**virgil private-key-del** -a *arg* -k *file* \[-p *arg*\] \[-V\] \[--\]
-\[--version\] \[-h\]
+        virgil private-key-del  -a <arg> -k <file> [-p <arg>] [-V] [--] [--version]
+                        [-h]
 
 DESCRIPTION
 ===========
@@ -44,3 +44,10 @@ EXAMPLES
 
         virgil private-key-del -k private.key -a *card_id*
 
+SEE ALSO
+========
+
+virgil(1)  
+keygen(1)  
+identity-confirm-private(1)  
+identity-confirm-global(1)

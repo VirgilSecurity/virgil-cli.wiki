@@ -6,8 +6,8 @@ NAME
 SYNOPSIS
 ========
 
-**virgil private-key-get** \[-o *file*\] -a \*\* -f *file* \[-V\] \[--\]
-\[--version\] \[-h\]
+        virgil private-key-get  [-o <file>] -a <arg> -f <file> [-V] [--] [--version]
+                        [-h]
 
 DESCRIPTION
 ===========
@@ -17,29 +17,37 @@ Get the Private Key from the Private Key Service
 OPTIONS
 =======
 
-    -o *file*,  --out *file*
-     Private Key. If omitted, stdout is used.
+        -o <file>,  --out <file>
+         Private Key. If omitted, stdout is used.
 
-    -a **,  --card-id **
-     (required)  virgil Card identifier
+        -a <arg>,  --card-id <arg>
+         (required)  virgil Card identifier
 
-    -f *file*,  --validated-identity *file*
-     (required)  Validated identity
+        -f <file>,  --validated-identity <file>
+         (required)  Validated identity
 
-    -V,  --VERBOSE
-     Show detailed information
+        -V,  --VERBOSE
+         Show detailed information
 
-    --,  --ignore_rest
-     Ignores the rest of the labeled arguments following this flag.
+        --,  --ignore_rest
+         Ignores the rest of the labeled arguments following this flag.
 
-    --version
-     Displays version information and exits.
+        --version
+         Displays version information and exits.
 
-    -h,  --help
-     Displays usage information and exits.
+        -h,  --help
+         Displays usage information and exits.
 
 EXAMPLES
 ========
 
         virgil private-key-get -a *card_id* -f validated_identity.txt -o private.vkey
 
+SEE ALSO
+========
+
+virgil(1)  
+keygen(1)  
+private-key-add(1)  
+identity-confirm-private(1)  
+identity-confirm-global(1)

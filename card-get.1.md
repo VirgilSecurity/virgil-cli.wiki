@@ -1,13 +1,13 @@
 NAME
 ====
 
-**card-get** -- return Card(s)
+**card-get** -- return Global/Private Virgil Card\[s\]
 
 SYNOPSIS
 ========
 
-**virgil card-get** \[-o *arg*\] -a *arg* \[-e *arg*\] \[-k *file*\]
-\[-p *arg*\] \[-V\] \[--\] \[--version\] \[-h\]
+        virgil card-get [-o *arg*] -a *arg* [-e *arg*] [-k *file*] [-p *arg*] [-V]
+                     [--] [--version] [-h]
 
 DESCRIPTION
 ===========
@@ -18,42 +18,50 @@ public-key-id
 OPTIONS
 =======
 
-    -o *arg*,  --out *arg*
-     Folder in which will be saved a Virgil Cards
+        -o *arg*,  --out *arg*
+         Folder in which will be saved a Virgil Cards
 
-    -a *arg*,  --card-id *arg*
-     (required)  virgil Card identifier
+        -a *arg*,  --card-id *arg*
+         (required)  virgil Card identifier
 
-    -e *arg*,  --public-key-id *arg*
-     Public Key identifier
+        -e *arg*,  --public-key-id *arg*
+         Public Key identifier
 
 
-    -k *file*,  --key *file*
-     Private key
+        -k *file*,  --key *file*
+         Private key
 
-    -p *arg*,  --private-key-password *arg*
-     Password to be used for Private Key encryption.
+        -p *arg*,  --private-key-password *arg*
+         Password to be used for Private Key encryption.
 
-    -V,  --VERBOSE
-     Show detailed information
+        -V,  --VERBOSE
+         Show detailed information
 
-    --,  --ignore_rest
-     Ignores the rest of the labeled arguments following this flag.
+        --,  --ignore_rest
+         Ignores the rest of the labeled arguments following this flag.
 
-    --version
-     Displays version information and exits.
+        --version
+         Displays version information and exits.
 
-    -h,  --help
-     Displays usage information and exits.
+        -h,  --help
+         Displays usage information and exits.
 
 EXAMPLES
 ========
 
 1.  Return a Card by card-id:
 
-        virgil card-get -a *card_id*
+        virgil card-get -a <card_id>
 
 2.  Return a group of Cards connected with public-key-id, card-id
     belongs to one of the Cards:
 
-        virgil card-get -a *card_id* -e *public_key_id* -k private.key
+        virgil card-get -a <card_id> -e <public_key_id> -k private.key
+
+SEE ALSO
+========
+
+virgil(1)  
+card-create(1)  
+card-search-global(1)  
+card-search-private(1)

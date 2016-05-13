@@ -2,17 +2,17 @@ NAME
 ====
 
 **identity-validate** -- check *validated-identity* received by
-*identity-confirm*
+*identity-confirmglobal*
 
 SYNOPSIS
 ========
 
-**virgil identity-valid** -f *file* \[-V\] \[--\] \[--version\] \[-h\]
+        virgil identity-valid -f <file> [-V] [--] [--version] [-h]
 
 DESCRIPTION
 ===========
 
-Check *validated-identity* received by *identity-confirm*
+Check *validated-identity* received by *identity-confirm-global*
 
 OPTIONS
 =======
@@ -41,3 +41,9 @@ EXAMPLES
 ========
 
         virgil identity-valid -f validated-identity.txt
+
+SEE ALSO
+========
+
+virgil(1)  
+identity-confirm-global(1)

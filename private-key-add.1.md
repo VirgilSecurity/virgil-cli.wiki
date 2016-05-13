@@ -6,8 +6,8 @@ NAME
 SYNOPSIS
 ========
 
-**virgil private-key-add** -a *arg* -k *file* \[-p *arg*\] \[-V\] \[--\]
-\[--version\] \[-h\]
+        virgil private-key-add  -a <arg> -k <file> [-p <arg>] [-V] [--] [--version]
+                        [-h]
 
 DESCRIPTION
 ===========
@@ -49,5 +49,15 @@ OPTIONS
 EXAMPLES
 ========
 
+1.  Add Private Key to Private Keys Service:
+
         virgil private-key-add -k private.key -a *card_id*
 
+SEE ALSO
+========
+
+virgil(1)  
+private-key-del(1)  
+keygen(1)  
+identity-confirm-private(1)  
+identity-confirm-global(1)
