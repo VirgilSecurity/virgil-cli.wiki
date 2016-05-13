@@ -28,7 +28,7 @@ Generate a Private Key with given parameters.
 **key2pub**  
 Extract a Public Key from the Private Key.
 
-**encrypt**
+**encrypt**  
 Encrypt data for given recipients which can be defined by the Virgil Keys
 and by passwords.
 
