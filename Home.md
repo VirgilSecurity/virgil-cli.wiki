@@ -28,7 +28,7 @@ Generate Private Key with given parameters.
 **key2pub**  
 Extract Public Key from the Private Key.
 
-**encrypt**  
+**encrypt**
 Encrypt data for given recipients which can be defined by Virgil Keys
 and by passwords.
 
@@ -43,23 +43,23 @@ Sign data with Private Key.
 Verify data and signature with Public Key.
 
 **hash**  
-Derives the obfuscated data from incoming parameters using
+Derives the obfuscated data from the incoming parameters using
 PBKDF function.
 
 IDENTITY SERVICE COMMANDS
 =========================
 
 **identity-confirm-global**  
-Confirmation of the Identity. Returns validation\_token which is
-required for operations with Cards and confirmed identity:
+Confirmation of the Identity. Returns the validation\_token which is
+required for the operations with Cards and confirmed identity:
 
 1.  `card-create-global(1)`;
 2.  `card-revoke-global(1)`;
 3.  \`public-key-revoke(1).
 
 **identity-confirm-private**  
-Confirmation of the Identity. Returns validation\_token which is
-required for operations with Cards and confirmed identity:
+Confirmation of the Identity. Returns the validation\_token which is
+required for the operations with Cards and confirmed identity:
 
 1.  `card-create-private(1)`;
 2.  `card-revoke-private(1)`;
@@ -96,11 +96,11 @@ Create a Private Virgil Card. Creates a Private Virgil Card. This
 means identity-confirm-private.
 
 **card-search-global**  
-Search Card by email or application name search
+Search Card by email or application name
 
 **card-search-private**  
-Search Card by email, search with criteria:  
-1. Including Cards with unconfirmed Identity;  
+Search Card by email. Search criteria:  
+1. Include Cards with unconfirmed Identity;  
 1. Search for Cards which have signed some other Cards.  
 
 **card-get**  
