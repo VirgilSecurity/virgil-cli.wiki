@@ -14,8 +14,8 @@ DESCRIPTION
 
 The utility allows you to encrypt data with a password or combination of
 Public Key + recipient-id. recipient-id is an identifier which will be
-connected with Public Key. If a *sender* has a Card, his recipient-id is
-the Card's id. Also Public Keys is saved in the Card.
+connected with the Public Key. If a *sender* has a Card, his recipient-id is
+the Card's id. Also, the Public Keys is saved in the Card.
 
 OPTIONS
 =======
@@ -53,7 +53,7 @@ OPTIONS
 
             * if password, then <value> - recipient's password;
 
-            * if id, then <value> - recipient's UUID associated with Virgil
+            * if id, then <value> - recipient's UUID associated with the Virgil
 
              Card identifier;
 
@@ -67,7 +67,7 @@ OPTIONS
                 pubkey:bob/public.key:ForBob.
 
             * if private, then set type:value for searching Private Virgil
-                Card[s].  For example: private:e<obfuscator_type>:<obfuscator_value> ( obfiscator - see 'virgil hash')
+                Card[s].  For example: private:<obfuscator_type>:<obfuscator_value> (obfiscator - see 'virgil hash')
 
 EXAMPLES
 ========
