@@ -55,7 +55,7 @@ required for the operations with Cards and the confirmed identity:
 
 1.  `card-create-global(1)`;
 2.  `card-revoke-global(1)`;
-3.  \`public-key-revoke(1).
+3.  `public-key-revoke(1)`.
 
 **identity-confirm-private**  
 Confirmation of the Identity. Returns the validation\_token which is
@@ -63,7 +63,7 @@ required for the operations with the Cards and the confirmed identity:
 
 1.  `card-create-private(1)`;
 2.  `card-revoke-private(1)`;
-3.  \`public-key-revoke(1).
+3.  `public-key-revoke(1)`.
 
 **identity-verify**  
 Verifies the identity. Returns action\_id.
