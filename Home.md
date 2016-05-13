@@ -23,24 +23,24 @@ COMMON COMMANDS
 ===============
 
 **keygen**  
-Generate Private Key with given parameters.
+Generate a Private Key with given parameters.
 
 **key2pub**  
-Extract Public Key from the Private Key.
+Extract a Public Key from the Private Key.
 
 **encrypt**
-Encrypt data for given recipients which can be defined by Virgil Keys
+Encrypt data for given recipients which can be defined by the Virgil Keys
 and by passwords.
 
 **decrypt**  
-Decrypt data for given recipient which can be defined by Virgil Public
+Decrypt data for given recipient which can be defined by the Virgil Public
 Key or by password.
 
 **sign**  
-Sign data with Private Key.
+Sign data with the Private Key.
 
 **verify**  
-Verify data and signature with Public Key.
+Verify data and signature with the Public Key.
 
 **hash**  
 Derives the obfuscated data from the incoming parameters using
@@ -51,7 +51,7 @@ IDENTITY SERVICE COMMANDS
 
 **identity-confirm-global**  
 Confirmation of the Identity. Returns the validation\_token which is
-required for the operations with Cards and confirmed identity:
+required for the operations with Cards and the confirmed identity:
 
 1.  `card-create-global(1)`;
 2.  `card-revoke-global(1)`;
@@ -59,14 +59,14 @@ required for the operations with Cards and confirmed identity:
 
 **identity-confirm-private**  
 Confirmation of the Identity. Returns the validation\_token which is
-required for the operations with Cards and confirmed identity:
+required for the operations with the Cards and the confirmed identity:
 
 1.  `card-create-private(1)`;
 2.  `card-revoke-private(1)`;
 3.  \`public-key-revoke(1).
 
 **identity-verify**  
-Verify an identity Returns action\_id.
+Verifies the identity. Returns action\_id.
 
 **identity-validate**  
 Validates the passed token. Checks whether validation\_token is valid.
@@ -76,13 +76,13 @@ KEYS SERVICE COMMANDS
 =====================
 
 **public-key-get**  
-Get user's Virgil Public Key from the Virgil Keys service.
+Get user's Virgil Public Key from the Virgil Keys Service.
 
 **public-key-revoke**  
-Revoke Public Key’s data. Within one-to-many model we can have Cards
-with a single Public key and connected with public-key-id. Instead of
+Revoke the Public Key’s data. Within one-to-many model we can have the Cards
+with a single Public Key and connected with public-key-id. Instead of
 deleting every Card one at a time we can delete all the Cards connected
-with Public Key ID.
+with the Public Key ID.
 
 VIRGIL CARD SERVICE COMMANDS
 ============================
@@ -96,33 +96,33 @@ Create a Private Virgil Card. Creates a Private Virgil Card. This
 means identity-confirm-private.
 
 **card-search-global**  
-Search Card by email or application name
+Search the Card by the email or the application name.
 
 **card-search-private**  
-Search Card by email. Search criteria:  
-1. Include Cards with unconfirmed Identity;  
-1. Search for Cards which have signed some other Cards.  
+Search the Card by the email. Search criteria:  
+1. Include the Cards with an unconfirmed Identity;  
+1. Search for the Cards which have signed some other Cards.  
 
 **card-get**  
-Get user's Virgil Card from the Virgil Keys service.
+Get user's Virgil Card from the Virgil Keys Service.
 
 **card-revoke-private**  
-Revoke a Private Virgil Card by card-id.
+Revoke the Private Virgil Card by the card-id.
 
 **card-revoke-global**  
-Revoke a Global Virgil Card by card-id.
+Revoke the Global Virgil Card by the card-id.
 
 PRIVATE KEYS SERVICE COMMANDS
 =============================
 
 **private-key-add**  
-Add existing Private Key to the Private Keys Service.
+Add an existing Private Key to the Private Keys Service.
 
 **private-key-get**  
-Get Private Key from the Virgil Private Keys Service.
+Get the Private Key from the Virgil Private Keys Service.
 
 **private-key-del**  
-Delete Private Key object from the Private Keys Service.
+Delete the Private Key object from the Private Keys Service.
 
 SEE ALSO
 ========
