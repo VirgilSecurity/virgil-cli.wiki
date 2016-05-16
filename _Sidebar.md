@@ -8,7 +8,7 @@
     - [verify](verify.1)
     - [keygen](keygen.1)
     - [key2pub](key2pub.1)
-    - [hash](key2pub.1)
+    - [hash](hash.1)
 
 * Identity:
     - [identity-verify](identity-verify.1)
