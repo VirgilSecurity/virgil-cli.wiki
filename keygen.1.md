@@ -95,7 +95,7 @@ EXAMPLES
 
         virgil keygen -o private.key -a secp521r1
 
-4.  Generate RSA Private Key:
+4.  Generate 8192-bits RSA Private Key:
 
         virgil keygen -a rsa8192 -o private.key
 
