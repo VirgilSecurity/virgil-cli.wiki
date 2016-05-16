@@ -147,7 +147,7 @@ For Mac OS X:
 
 1.   Checkout specific branch.
 
-            git checkout release
+            git checkout v2.0.0
 
 1.   Create folder for the build purposes and go to it
 
