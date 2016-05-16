@@ -58,8 +58,8 @@ OPTIONS
 
          For example: 
 
-         1. private:<obfuscator_type><obfuscator_email> ( obfiscator - see 'virgil hash')
-         1. private:<identity_type><identity_value>; private:email:alice@domain.com
+         private:<obfuscator_type><obfuscator_email> (obfiscator - see 'virgil hash')
+         private:<identity_type><identity_value>; private:email:alice@domain.com
 
 
         -V,  --VERBOSE
