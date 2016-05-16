@@ -76,12 +76,11 @@ EXAMPLES
 
         virgil card-create -f validated-identity.txt --public-key-id <public_key_id> -k private.key -o my_card.vcard
 
-3.  Create a Global Virgil Card with confirming identity:
+3.  Create a Global Virgil Card:
 
         virgil card-create-global -d alice@domain.com --public-key public.key -k alice/private.key -o alice/my_card.vcard
 
-4.  Create a connection with an already existing Card with confirming
-    identity, Identity by public-key-id:
+4.  Create a connection with an already existing Card, Identity by public-key-id:
 
         virgil card-create-global -d alice@domain.com -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
 
