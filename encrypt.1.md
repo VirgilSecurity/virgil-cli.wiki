@@ -57,7 +57,7 @@ OPTIONS
 
              Card identifier;
 
-            * if vcard, then <value> - recipient's the Virgil Card file
+            * if vcard, then <value> - recipient's Virgil Card file
 
               stored locally;
 
