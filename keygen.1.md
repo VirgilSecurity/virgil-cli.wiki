@@ -82,8 +82,8 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Generate Elliptic 384-bits NIST Curve Private Key(default), your
-    password will be requested:
+1.  Generate Curve25519 Private Key(default), your password will be
+   requested:
 
         virgil keygen -o private.key
 
