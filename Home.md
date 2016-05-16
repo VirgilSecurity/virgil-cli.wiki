@@ -124,7 +124,7 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 ###  Unix toolchain
 *   [CMake](http://www.cmake.org/) (accessible in command prompt). Minimum version: 3.2.
 *   [Git](http://git-scm.com/) (accessible in command prompt).
-*   [libcurl + SSL](http://curl.haxx.se/libcurl/)
+*   [libcurl-devel + SSL](https://curl.haxx.se/download.html)
 
 For Ubuntu (package libcurl4-openssl-dev):
 
