@@ -51,19 +51,21 @@ IDENTITY SERVICE COMMANDS
 
 **identity-confirm-global**  
 Confirmation of the Identity. Returns the validation\_token which is
-required for the operations with Cards and the confirmed identity:
+required for the operations with Global Cards and the confirmed identity:
 
 1.  `card-create-global(1)`;
 2.  `card-revoke-global(1)`;
-3.  `public-key-revoke(1)`.
+3.  `public-key-revoke(1)`;
+4.  `private-key-get(1)`.
 
 **identity-confirm-private**  
 Confirmation of the Identity. Returns the validation\_token which is
-required for the operations with the Cards and the confirmed identity:
+required for the operations with the Private Cards and the confirmed identity:
 
 1.  `card-create-private(1)`;
 2.  `card-revoke-private(1)`;
-3.  `public-key-revoke(1)`.
+3.  `public-key-revoke(1)`;
+4.  `private-key-get(1)`.
 
 **identity-verify**  
 Verifies the identity. Returns action\_id.
@@ -99,9 +101,7 @@ means identity-confirm-private.
 Search the Card by the email or the application name.
 
 **card-search-private**  
-Search the Card by the email. Search criteria:  
-1. Include the Cards with an unconfirmed Identity;  
-1. Search for the Cards which have signed some other Cards.  
+Search the Card by the type:value. Search include the Private Cards with an unconfirmed Identity;  
 
 **card-get**  
 Get user's Virgil Card from the Virgil Keys Service.
