@@ -11,8 +11,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Get Public Key from the given Private Key
-
+Extract Public Key from the Private Key
 OPTIONS
 =======
 
