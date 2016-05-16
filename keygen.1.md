@@ -82,8 +82,7 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Generate Curve25519 Private Key(default), your password will be
-   requested:
+1.  Generate Curve25519 Private Key(default)
 
         virgil keygen -o private.key
 
