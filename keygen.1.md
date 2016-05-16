@@ -87,7 +87,8 @@ EXAMPLES
 
         virgil keygen -o private.key
 
-2.  Generate Elliptic Curve Private Key with password protection:
+2.  Generate Elliptic Curve Private Key with password protection, your password will be
+   requested:
 
         virgil keygen -o private.key -p STRONGPASS
 
