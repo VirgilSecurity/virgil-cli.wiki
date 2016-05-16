@@ -82,7 +82,7 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Generate Curve25519 Private Key(default)
+1.  Generate Curve25519 Private Key(default), your password will be requested
 
         virgil keygen -o private.key
 
@@ -90,11 +90,11 @@ EXAMPLES
 
         virgil keygen -o private.key -p STRONGPASS
 
-3.  Generate Elliptic 521-bits NIST Curve Private Key:
+3.  Generate Elliptic 521-bits NIST Curve Private Key, your password will be requested:
 
         virgil keygen -o private.key -a secp521r1
 
-4.  Generate 8192-bits RSA Private Key:
+4.  Generate 8192-bits RSA Private Key, your password will be requested:
 
         virgil keygen -a rsa8192 -o private.key
 
