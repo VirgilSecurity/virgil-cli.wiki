@@ -40,9 +40,7 @@ OPTIONS
          (OR required)  Identity: email
              -- OR --
         -f <file>,  --validated-identity <file>
-         (OR required)  Validated identite, see 
-
-[virgil identity-confirm-global](https://github.com/VirgilSecurity/virgil-cli/wiki/identity-confirm-global.1)
+         (OR required)  Validated identite, see 'virgil identity-confirm-global'
 
 
         -o <file>,  --out <file>
