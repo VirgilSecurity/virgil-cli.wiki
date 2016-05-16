@@ -63,7 +63,7 @@ OPTIONS
         -p <arg>,  --private-key-password <arg>
          Password to be used for Private Key encryption.
 
-        --not-password-input
+        --no-password-input
          If parameter -p, --private-key-password is omitted, password won’t
          be requested.
 
@@ -86,8 +86,7 @@ EXAMPLES
 
         virgil keygen -o private.key
 
-2.  Generate Elliptic Curve Private Key with password protection, your password will be
-   requested:
+2.  Generate Elliptic Curve Private Key with password protection:
 
         virgil keygen -o private.key -p STRONGPASS
 
