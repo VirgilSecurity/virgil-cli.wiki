@@ -69,12 +69,12 @@ EXAMPLES
 
 1.  Create a Global Virgil Card:
 
-        virgil card-create -f validated-identity.txt --public-key public.key -k private.key -o my_card.vcard
+        virgil card-create-global -f validated-identity.txt --public-key public.key -k private.key -o my_card.vcard
 
-2.  Create a connection with an already existing the Global Virgil Card,
+2.  Create a connection with already existing Global Virgil Card,
     Identity by public-key-id:
 
-        virgil card-create -f validated-identity.txt --public-key-id <public_key_id> -k private.key -o my_card.vcard
+        virgil card-create-global -f validated-identity.txt --public-key-id <public_key_id> -k private.key -o my_card.vcard
 
 3.  Create a Global Virgil Card:
 
