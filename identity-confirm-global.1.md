@@ -35,10 +35,10 @@ OPTIONS
          Identity email
 
         --action-id <arg>
-         Action id.
+         Action id, see 'virgil identity-verify'
 
         --confirmation-code <arg>
-         Confirmation code
+         Confirmation code, see 'virgil identity-verify'
 
         -t <int>,  --time-to-live <int>
          Time to live, by default = 3600.
