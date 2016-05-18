@@ -34,7 +34,7 @@ OPTIONS
         -d <arg>,  --identity <arg>
          Identity email
 
-        --action-id <arg> 
+        --action-id <file> 
          The action identifier that was obtained on verification step, see 'virgil identity-verify'
 
         --confirmation-code <arg>
