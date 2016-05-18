@@ -34,11 +34,11 @@ OPTIONS
         -d <arg>,  --identity <arg>
          Identity email
 
-        --action-id <arg>
-         Action id, see 'virgil identity-verify'
+        --action-id <arg> 
+         The action identifier that was obtained on verification step, see 'virgil identity-verify'
 
         --confirmation-code <arg>
-         Confirmation code, see 'virgil identity-verify'
+         The confirmation code that was recived on email box, see 'virgil identity-verify'
 
         -t <int>,  --time-to-live <int>
          Time to live, by default = 3600.
