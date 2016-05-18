@@ -87,7 +87,8 @@ EXAMPLES
 3.  Identity confirmation with requests number limit = 2 and time
     validity limit = 3600:
 
-        virgil identity-confirm-global --action-id <action_id> --confirmation-code <code> -o alice/validated-identity.txt
+        virgil identity-verify -d email:user@domain.com -o userDomain/action_id.txt
+        virgil identity-confirm-global --action-id userDomain/action_id.txt --confirmation-code <code> -o alice/validated-identity.txt
 
 SEE ALSO
 ========
