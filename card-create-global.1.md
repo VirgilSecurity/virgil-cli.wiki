@@ -80,7 +80,7 @@ EXAMPLES
 
         virgil card-create-global -d alice@domain.com --public-key public.key -k alice/private.key -o alice/my_card.vcard
 
-4.  Create a connection with an already existing Card, Identity by public-key-id:
+4.  Create a connection with an already existing Global Virgil Card, Identity by public-key-id manually:
 
         virgil card-create-global -d alice@domain.com -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
 
