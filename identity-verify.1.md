@@ -11,7 +11,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Verify an Identity for Global Virgil Card
+Verify an Identity for Global Virgil Card.
+
+1. Send *confirmation_code* on the email
+1. Return *action_id*
+
 
 OPTIONS
 =======
@@ -37,7 +41,7 @@ OPTIONS
 RETURN VALUE
 ============
 
-On success, <action_id> is returned. On error, throw exeption.
+On success, *action_id* is returned. On error, throw exeption.
 
 EXAMPLES
 ========
