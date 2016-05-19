@@ -45,11 +45,15 @@ EXAMPLES
 
 1.  The global search for application Cards by email:
 
-        virgil card-search-global -e <app_name> -o app_cards/
+        virgil card-search-global -e alice@mailinator.com
 
 2.  The global search for application Cards by application name:
 
-        virgil card-search-global -c "com.virgilsecurity.*" -o all_app_cards/
+        virgil card-search-global -c <app_name>
+
+3. Get all application cards:
+
+        virgil card-search-global -c "com.virgilsecurity.*"
 
 SEE ALSO
 ========
