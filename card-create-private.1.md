@@ -82,7 +82,7 @@ EXAMPLES
 2.  Create a connection with an already existing a Private Virgil Card
     with a confirmed Identity by public-key-id
 
-        virgil card-create-private -f validated-identity.txt --public-key-id *public_key_id* -k private.key -o my_card.vcard
+        virgil card-create-private -f validated-identity.txt --public-key-id <public_key_id> -k private.key -o my_card.vcard
 
 3.  Create a Private Virgil Card with an unconfirmed Identity
 
@@ -91,7 +91,7 @@ EXAMPLES
 4.  Create a connection with an already existing a Private Virgil Card
     with an unconfirmed Identity by public-key-id
 
-        virgil card-create-private -d email:anonim@gmail.com --public-key-id *public_key_id* -k private.key -o my_card.vcard
+        virgil card-create-private -d email:anonim@gmail.com --public-key-id <public_key_id> -k private.key -o my_card.vcard
 
 SEE ALSO
 ========
