@@ -11,7 +11,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Return the Public Key by <public-key-id>
+Return the Public Key by <_public-key-id_>
 
 OPTIONS
 =======
