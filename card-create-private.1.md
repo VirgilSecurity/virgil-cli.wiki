@@ -21,19 +21,23 @@ users. There are two types of Cards:
 [identity-confirm-private(1)](https://github.com/VirgilSecurity/virgil-cli/wiki/identity-confirm-private.1)
 1. with an unconfirmed identity.
 
-A Card with a confirmed Identity guarantees that a user with given email
+A Private Virgil Card with a confirmed Identity guarantees that a user with given email
 has been checked.
 
-A Card with an unconfirmed Identity lets use Public Keys Service
+A Private Virgil Card with an unconfirmed Identity lets use Public Keys Service
 infrastructure while staying anonymous. There is *no way* to turn a Card
 with an unconfirmed Identity into a Card with a confirmed Identity!
 
 Connections between Cards can be created. Model many-to-many is
-implemented in PKI. It means that we can have Cards with: 1. one Public
-Key and *different* Identities; 1. one Public Key and *one* identity; 1.
-different Public Keys and *different* Identities; 1. different Public
-Keys and *one* Identity; 1. one Public Key and *one* Identity connected
-with public-key-id; 1. one Public Key and *different* identities
+implemented in PKI. It means that we can have Cards with: 
+
+1. one Public Key and *different* Identities;
+1. one Public Key and *one* identity;
+1. different Public Keys and *different* Identities;
+1. different Public Keys and *one* Identity;
+1. one Public Key and *one* Identity connected
+with public-key-id;
+1. one Public Key and *different* identities
 connected with public-key-id.
 
 OPTIONS
@@ -50,12 +54,10 @@ OPTIONS
          (OR required)  Identity: type:value
              -- OR --
         -f <file>,  --validated-identity <file>
-         (OR required)  Validated identity. See 'virgil
-         identity-confirm-private'
-
+         (OR required)  Validated identity. See 'identity-confirm-private'
 
         -o <file>,  --out <file>
-         virgil Card. If omitted, stdout is used.
+         Private Virgil Card. If omitted, stdout is used.
 
         -k <file>,  --key <file>
          (required)  Private key
