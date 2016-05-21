@@ -1,7 +1,7 @@
 NAME
 ====
 
-**public-key-revoke** -- revoke the Card from the Public Keys Service
+**public-key-revoke** -- revoke the Global/Private Virgil Cards from the Public Keys Service
 
 SYNOPSIS
 ========
@@ -12,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Revoke a group of Cards from the Public Keys Service connected by
+Revoke a group of Global/Private Cards from the Public Keys Service connected by
 public-key-id + card-id of one of the Cards from the group
 
 OPTIONS
@@ -53,13 +53,13 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Revoke a chain of cards with confirmed identities connected by
-    public-key-id from virgil Keys Service::
+1.  Revoke a chain of Virgil Private Cards with confirmed identities connected by
+    public-key-id from Public Keys Service:
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/validated-identity.txt
 
-2.  Revoke a chain of cards with unconfirmed identities connected by
-    public-key-id from virgil Keys Service:
+2.  Revoke a chain of Virgil Private Cards with unconfirmed identities connected by
+    public-key-id from Public Keys Service:
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d email:user@domain.com
 
