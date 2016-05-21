@@ -22,7 +22,7 @@ OPTIONS
          Folder in which will be saved a Virgil Cards
 
         -a <arg>,  --card-id <arg>
-         (required)  virgil Card identifier
+         (required)  Virgil Card identifier
 
         -e <arg>,  --public-key-id <arg>
          Public Key identifier
