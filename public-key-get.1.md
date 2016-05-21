@@ -11,13 +11,13 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Return the Public Key by Public Key id
+Return the Public Key by <public-key-id>
 
 OPTIONS
 =======
 
         -o <file>,  --out <file>
-         virgil Public Key. If omitted, stdout is used.
+         Virgil Public Key. If omitted, stdout is used.
 
         -e <arg>,  --public-key-id <arg>
          (required)  Public Key identifier
