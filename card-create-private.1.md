@@ -24,7 +24,7 @@ users. There are two types of Cards:
 A Private Virgil Card with a confirmed Identity guarantees that a user with given email
 has been checked.
 
-A Private Virgil Card with an unconfirmed Identity lets use Public Keys Service
+A Private Virgil Card with an unconfirmed Identity lets uses Public Keys Service
 infrastructure while staying anonymous. There is *no way* to turn a Card
 with an unconfirmed Identity into a Card with a confirmed Identity!
 
