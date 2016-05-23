@@ -62,7 +62,7 @@ On success, *validated identity model*:
         "validation_token": *validation_token*
     }
 
-is returned. On error, throw exeption.
+is returned. On error, throw exception.
 
 EXAMPLES
 ========
