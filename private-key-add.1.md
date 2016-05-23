@@ -18,7 +18,7 @@ General statements:
     the Public Keys Service.
 2.  Make sure that you have a public/private key pair and you have
     already uploaded the public key to the Public Keys Service.
-3.  Make sure that you have your private key on local machine.
+3.  Make sure that you have your private key on the local machine.
 4.  Make sure that you have registered an application at [Virgil
     Security, Inc](https://developer.virgilsecurity.com/account/signup).
 
