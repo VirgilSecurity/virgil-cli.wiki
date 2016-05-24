@@ -128,7 +128,7 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 *   [libcurl-devel + SSL](https://curl.haxx.se/download.html)
  - For Ubuntu (package libcurl4-openssl-dev):
         
-            apt-get -y install git libcurl4-openssl-dev
+            apt-get -y install libcurl4-openssl-dev
 
   - For Mac OS X:
 
