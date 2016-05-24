@@ -27,7 +27,7 @@ OPTIONS
           |rsa8192>,  --algorithm <bp256r1|bp384r1|bp512r1|secp192r1|secp224r1
           |secp256r1|secp384r1|secp521r1|secp192k1|secp224k1|secp256k1|ed25519
           |rsa3072|rsa4096|rsa8192>
-         Generate elliptic curve key or RSA key with oneof the following
+         Generate elliptic curve key or RSA key with one of the following
          positions:
 
             * bp256r1 - 256-bits Brainpool curve;
