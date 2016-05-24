@@ -1,7 +1,7 @@
 NAME
 ====
 
-**card-create** -- create a Private Virgil Card
+**card-create-private** -- create a Private Virgil Card
 
 SYNOPSIS
 ========
