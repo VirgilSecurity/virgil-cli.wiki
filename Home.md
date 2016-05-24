@@ -120,19 +120,20 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 
 
 ## Build Unix
-
-###  Unix toolchain
+* Compiler:
+  - ```g++``` (version >= 4.8.5), or
+  - ```clang++``` (version >= 3.5), or
+  - ```msvc++``` (version >= 12.0)
 *   [CMake](http://www.cmake.org/) (accessible in command prompt). Minimum version: 3.2.
 *   [Git](http://git-scm.com/) (accessible in command prompt).
 *   [libcurl-devel + SSL](https://curl.haxx.se/download.html)
+ - For Ubuntu (package libcurl4-openssl-dev):
+        
+            apt-get -y install git libcurl4-openssl-dev
 
-For Ubuntu (package libcurl4-openssl-dev):
+  - For Mac OS X:
 
-        apt-get -y install git libcurl4-openssl-dev
-
-For Mac OS X:
-
-        brew install curl --with-openssl
+            brew install curl --with-openssl
 
 ### Unix build steps
 1.   Open terminal
