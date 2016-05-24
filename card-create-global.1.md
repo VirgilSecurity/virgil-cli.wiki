@@ -67,7 +67,7 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Create a Global Virgil Card:
+1.  Create a Global Virgil Card with confirmed identity:
 
         virgil card-create-global -f validated-identity.txt --public-key public.key -k private.key -o my_card.vcard
 
