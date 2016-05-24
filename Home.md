@@ -122,8 +122,7 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 ## Build Unix
 * Compiler:
   - ```g++``` (version >= 4.8.5), or
-  - ```clang++``` (version >= 3.5), or
-  - ```msvc++``` (version >= 12.0)
+  - ```clang++``` (version >= 3.5)
 *   [CMake](http://www.cmake.org/) (accessible in command prompt). Minimum version: 3.2.
 *   [Git](http://git-scm.com/) (accessible in command prompt).
 *   [libcurl-devel + SSL](https://curl.haxx.se/download.html)
