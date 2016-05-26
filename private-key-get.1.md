@@ -41,7 +41,7 @@ OPTIONS
 EXAMPLES
 ========
 
-        virgil private-key-get -a *card_id* -f validated_identity.txt -o private.vkey
+        virgil private-key-get -a <card_id> -f validated_identity.txt -o private.vkey
 
 SEE ALSO
 ========
