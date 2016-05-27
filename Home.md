@@ -155,7 +155,7 @@ Bob verifies Alice's signature. He must have Alice's Public key to verify the si
 
 1.   Configure, build and install
 
-            cmake .. && make && sudo make install
+            cmake .. && make -j4 && sudo make install
 
 1.   Check installation
 
