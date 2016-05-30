@@ -88,6 +88,10 @@ EXAMPLES
 
         virgil identity-confirm-private -d alice@domain.com -t email -o validated-identity-private.txt --app-key application-private.key
 
+1.  Generate validation-token with obfuscated identity:
+
+        virgil identity-confirm-private -d <obfucate_value> -t <obfucate_type> -o validated-identity-private.txt --app-key application-private.key
+
 SEE ALSO
 ========
 
