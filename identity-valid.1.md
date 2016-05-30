@@ -2,7 +2,7 @@ NAME
 ====
 
 **identity-valid** -- check *validated-identity* received by
-*identity-confirmglobal*
+*identity-confirm-global*
 
 SYNOPSIS
 ========
