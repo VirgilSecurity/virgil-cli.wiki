@@ -2,20 +2,20 @@ NAME
 ====
 
 **identity-confirm-private** -- generate validation token based on
-application's private key.
+the application's private key.
 
 SYNOPSIS
 ========
 
-        virgil identity-confirm-private  [-o <file>] -d <arg> -t <arg> --app-key <file>
-                                 [--app-key-password <arg>] [-V] [--]
-                                 [--version] [-h]
+    virgil identity-confirm-private  [-o <file>] -d <arg> -t <arg> --app-key <file>
+                             [--app-key-password <arg>] [-V] [--]
+                             [--version] [-h]
 
 DESCRIPTION
 ===========
 
-Provides a helper methods to generate validation token based on
-application's private key. It is required for the following operations:
+Provides helper methods to generate validation token based on
+the application's private key. It is required for the following operations:
 
 1.  create a Private Virgil Card with a confirmed Identity;
 2.  revoke a Private Virgil Card, a group of Cards;
@@ -24,45 +24,62 @@ application's private key. It is required for the following operations:
 OPTIONS
 =======
 
-        -o <file>,  --validation-token <file>
-         A Validation-token. If omitted, stdout is used.
+    -o <file>,  --validation-token <file>
+     A Validation-token. If omitted, stdout is used.
 
-        -d <arg>,  --identity <arg>
-         (required)  Identity value
+    -d <arg>,  --identity <arg>
+     (required)  Identity value or obfuscated identity value
 
-        -t <arg>,  --identity-type <arg>
-         (required)  Identity type
+    -t <arg>,  --identity-type <arg>
+     (required)  Identity type or obfuscated identity type
 
-        --app-key <file>
-         (required)  Application Private key
+    --app-key <file>
+     (required)  Application Private key
 
-        --app-key-password <arg>
-         Password to be used for Application Private Key encryption.
+    --app-key-password <arg>
+     Password to be used for Application Private Key encryption.
 
-        -V,  --VERBOSE
-         Show detailed information
+    -V,  --VERBOSE
+     Show detailed information
 
-        --,  --ignore_rest
-         Ignores the rest of the labeled arguments following this flag.
+    --,  --ignore_rest
+     Ignores the rest of the labeled arguments following this flag.
 
-        --version
-         Displays version information and exits.
+    --version
+     Displays version information and exits.
 
-        -h,  --help
-         Displays usage information and exits.
+    -h,  --help
+     Displays usage information and exits.
 
 RETURN VALUE
 ============
 
 On success, *validated identity model*:
 
+    1. Not obfuscated identity value and identity type
+
+    -d, --identity = "alice@domain.com"
+    -t, --identity-type = "email"
+
     {
         "type": "email",
-        "value": "alice@gmail.com",
+        "value": "alice@domain.com",
         "validation_token": *validation_token*
     }
 
-is returned. On error, throw exception.
+    2. Obfuscated identity value and identity type
+
+    -d, --identity = "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r"
+    -t, --identity-type = "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni"
+
+    {
+        "type": "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni",
+        "value": "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r",
+        "validation_token": *validation_token*
+    }
+
+
+is returned. On error, throw an exception.
 
 EXAMPLES
 ========
