@@ -58,25 +58,25 @@ On success, *validated identity model*:
 
     1. Not obfuscated identity value and identity type
 
-    -d, --identity = "alice@domain.com"
-    -t, --identity-type = "email"
+        -d, --identity = "alice@domain.com"
+        -t, --identity-type = "email"
 
-    {
-        "type": "email",
-        "value": "alice@domain.com",
-        "validation_token": *validation_token*
-    }
+        {
+            "type": "email",
+            "value": "alice@domain.com",
+            "validation_token": *validation_token*
+        }
 
     2. Obfuscated identity value and identity type
 
-    -d, --identity = "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r"
-    -t, --identity-type = "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni"
+        -d, --identity = "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r"
+        -t, --identity-type = "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni"
 
-    {
-        "type": "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni",
-        "value": "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r",
-        "validation_token": *validation_token*
-    }
+        {
+            "type": "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni",
+            "value": "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r",
+            "validation_token": *validation_token*
+        }
 
 
 is returned. On error, throw an exception.
