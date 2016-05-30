@@ -6,8 +6,8 @@ NAME
 SYNOPSIS
 ========
 
-        virgil decrypt  [-i <file>] [-o <file>] [-c <file>] [-k <file>] [-p <arg>] -r
-                <arg> [-V] [--] [--version] [-h]
+    virgil decrypt  [-i <file>] [-o <file>] [-c <file>] [-k <file>] [-p <arg>] -r
+            <arg> [-V] [--] [--version] [-h]
 
 DESCRIPTION
 ===========
@@ -20,57 +20,57 @@ saved in the Card.
 OPTIONS
 =======
 
-        -i <file>,  --in <file>
-         Data to be decrypted. If omitted, stdin is used.
+    -i <file>,  --in <file>
+     Data to be decrypted. If omitted, stdin is used.
 
-        -o <file>,  --out <file>
-         Decrypted data. If omitted, stdout is used.
+    -o <file>,  --out <file>
+     Decrypted data. If omitted, stdout is used.
 
-        -c <file>,  --content-info <file>
-         Content info. Use this option if content info is not embedded in the
-         encrypted data.
+    -c <file>,  --content-info <file>
+     Content info. Use this option if content info is not embedded in the
+     encrypted data.
 
-        -k <file>,  --key <file>
-         Private Key.
+    -k <file>,  --key <file>
+     Private Key.
 
-        -p <arg>,  --private-key-password <arg>
-         Password to be used for Private Key encryption.
+    -p <arg>,  --private-key-password <arg>
+     Password to be used for Private Key encryption.
 
-        -r <arg>,  --recipient <arg>
-         (required)  Recipient defined in format:
+    -r <arg>,  --recipient <arg>
+     (required)  Recipient defined in format:
 
-         [password|id|vcard|email|private]:<value>
+     [password|id|vcard|email|private]:<value>
 
-         where:
+     where:
 
-            * if password, then <value> - recipient's password;
+        * if password, then <value> - recipient's password;
 
-            * if id, then <value> - recipient's UUID associated with Virgil Card
-         identifier;
+        * if id, then <value> - recipient's UUID associated with Virgil Card
+     identifier;
 
-            * if vcard, then <value> - recipient's Virgil Card/Cards file
+        * if vcard, then <value> - recipient's Virgil Card/Cards file
 
-              stored locally;
+          stored locally;
 
-            * if email, then <value> - recipient's email;
+        * if email, then <value> - recipient's email;
 
-            * if private, then set type:value for searching Private Virgil Card[s].
+        * if private, then set type:value for searching Private Virgil Card[s].
 
-         For example: 
-             1. private:<obfuscator_type>:<obfuscator_email> (obfiscator - see 'virgil hash')
-             2. private:<identity_type>:<identity_value>; private:email:alice@domain.com
+     For example: 
+         1. private:<obfuscator_type>:<obfuscator_email> (obfiscator - see 'virgil hash')
+         2. private:<identity_type>:<identity_value>; private:email:alice@domain.com
 
-        -V,  --VERBOSE
-         Show detailed information
+    -V,  --VERBOSE
+     Show detailed information
 
-        --,  --ignore_rest
-         Ignores the rest of the labeled arguments following this flag.
+    --,  --ignore_rest
+     Ignores the rest of the labeled arguments following this flag.
 
-        --version
-         Displays version information and exits.
+    --version
+     Displays version information and exits.
 
-        -h,  --help
-         Displays usage information and exits.
+    -h,  --help
+     Displays usage information and exits.
 
 EXAMPLES
 ========
