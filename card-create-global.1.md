@@ -74,15 +74,13 @@ EXAMPLES
 
         virgil card-create-global -d alice@domain.com --public-key public.key -k alice/private.key -o alice/my_card.vcard
 
-3.  Create a connection with already existing Global Virgil Card, by public-key-id manually:
-
-        virgil card-create-global -d alice@domain.com -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
-
-4.  Create a connection with already existing Global Virgil Card,
-    Identity by public-key-id:
+3.  Create a connection with already existing Global Virgil Card, by public-key-id:
 
         virgil card-create-global -f validated-identity.txt --public-key-id <public_key_id> -k private.key -o my_card.vcard
 
+4.  Create a connection with already existing Global Virgil Card, by public-key-id. With confirmed identity:
+
+        virgil card-create-global -d alice@domain.com -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
 
 
 SEE ALSO
