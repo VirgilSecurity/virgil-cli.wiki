@@ -90,7 +90,7 @@ EXAMPLES
 
 1.  Generate validation-token with obfuscated identity:
 
-        virgil identity-confirm-private -d <obfucate_value> -t <obfucate_type> -o validated-identity-private.txt --app-key application-private.key
+        virgil identity-confirm-private -d <obfuscate_value> -t <obfuscate_type> -o validated-identity-private.txt --app-key application-private.key
 
 SEE ALSO
 ========
