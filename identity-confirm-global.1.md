@@ -21,9 +21,10 @@ receive a validated-identity. **validated-identity** consists of
 *validation\_token* and your Identity. It is required for the following
 operations:
 
-1.  create a Global Virgil Card;
-2.  revoke a Global Virgil Card, a group of Cards;
-3.  get a Private key from the Private Keys Service.
+1.  create a Global Virgil Card. See 'virgil card-create-global';
+2.  revoke a Global Virgil Card, a group of Cards. See 'virgil card-revoke-global',
+'virgil public-key-revoke';
+3.  get a Private key from the Private Keys Service. See 'virgil private-key-get'.
 
 OPTIONS
 =======
@@ -69,7 +70,7 @@ On success, *validated identity model*:
         "validation_token": *validation_token*
     }
 
-is returned. On error, throw exeption.
+is returned. On error, throw an exception.
 
 EXAMPLES
 ========
