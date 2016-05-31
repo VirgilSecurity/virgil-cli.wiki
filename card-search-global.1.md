@@ -52,7 +52,7 @@ EXAMPLES
 
 2.  The global search for application Global Virgil Cards by application name:
 
-        virgil card-search-global -c <app_name> -o all_app_cards/
+        virgil card-search-global -c <app_name> -o app_cards/
 
 3. Get all application cards:
 
