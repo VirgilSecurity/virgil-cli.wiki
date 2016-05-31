@@ -45,12 +45,11 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Search for the Private Virgil Cards with a confirmed Identity:
+1.  Search for the Private Virgil Card[s] with a confirmed Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice/
 
-2.  Search for the Cards with a confirmed Identity and an
-    uncorfirmed Identity.
+2.  Search for the Cards with a confirmed Identity and an unconfirmed Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice-with-unconfirmed-identity/ -u
 
