@@ -19,7 +19,7 @@ OPTIONS
 =======
 
         -o <arg>,  --out <arg>
-         Folder in which will be saved a Virgil Cards
+         The folder in which will be saved the Virgil Cards
 
         -a <arg>,  --card-id <arg>
          (required)  Virgil Card identifier
