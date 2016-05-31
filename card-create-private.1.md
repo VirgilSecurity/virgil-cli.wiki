@@ -13,16 +13,14 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-A Private Virgil Card is a base of building the net of trust between
-users. There are two types of Cards: 
+There are two types of Cards: 
 
 1. with a confirmed identity.
 *validated\_identity* is required, it can be obtained in
 [identity-confirm-private(1)](https://github.com/VirgilSecurity/virgil-cli/wiki/identity-confirm-private.1)
 1. with an unconfirmed identity.
 
-A Private Virgil Card with a confirmed Identity guarantees that a user with given email
-has been checked.
+A Private Virgil Card with a confirmed Identity guarantees that a user has been checked.
 
 A Private Virgil Card with an unconfirmed Identity lets uses Public Keys Service
 infrastructure while staying anonymous. There is *no way* to turn a Card
