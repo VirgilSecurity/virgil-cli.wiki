@@ -1,7 +1,7 @@
 NAME
 ====
 
-**public-key-get** -- return Public Key
+**public-key-get** -- get Global/Private Virgil Public Key from the Public Key Service
 
 SYNOPSIS
 ========
@@ -20,7 +20,7 @@ OPTIONS
          Virgil Public Key. If omitted, stdout is used.
 
         -e <arg>,  --public-key-id <arg>
-         (required)  Public Key identifier
+         (required)  Global/Private Public Key identifier
 
 
         -V,  --VERBOSE
