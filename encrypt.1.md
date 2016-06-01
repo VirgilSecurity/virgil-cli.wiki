@@ -67,7 +67,7 @@ OPTIONS
                 pubkey:bob/public.key:ForBob.
 
             * if private, then set type:value for searching Private Virgil
-                Card[s] with confirmed identity (see 'card-create-private').  
+                Card[s] with confirmed identity (see 'virgil card-create-private').  
                 For example: private:<obfuscator_type>:<obfuscator_value> (obfuscator - see 'virgil hash')
 
 EXAMPLES
