@@ -54,7 +54,7 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Revoke a chain of Virgil Global Cards with confirmed identities connected by
+1.  Revoke a chain of Virgil Global Cards connected by
     public-key-id from Public Keys Service:
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/global-validated-identity.txt
