@@ -70,8 +70,7 @@ EXAMPLES
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d email:alice_main@domain.com -d email:alice_reserve@domain.com
 
-1.  Revoke a chain of Virgil Private Cards with unconfirmed identities connected by
-    public-key-id from Public Keys Service, with obfuscator identity value and/or type:
+1.  Revoke a chain of Virgil Private Cards with unconfirmed identities and obfuscator identity value and/or type connected by public-key-id from Public Keys Service :
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d <obfuscator_type>:<obfuscator_value_1> -d <obfuscator_type>:<obfuscator_value_2>
 
