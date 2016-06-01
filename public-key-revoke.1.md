@@ -54,20 +54,21 @@ OPTIONS
 EXAMPLES
 ========
 
+
 1.  Revoke a chain of Virgil Global Cards connected by
     public-key-id from Public Keys Service:
 
-        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/global-validated-identity.txt
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/global-main-validated-identity.txt -f alice/global-reserve-validated-identity.txt
 
 1.  Revoke a chain of Virgil Private Cards with confirmed identities connected by
     public-key-id from Public Keys Service:
 
-        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/private-validated-identity.txt
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/private-main-validated-identity.txt -f alice/private-reserve-validated-identity.txt
 
 1.  Revoke a chain of Virgil Private Cards with unconfirmed identities connected by
     public-key-id from Public Keys Service:
 
-        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d email:user@domain.com
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d email:alice_main@domain.com -d email:alice_reserve@domain.com
 
 SEE ALSO
 ========
