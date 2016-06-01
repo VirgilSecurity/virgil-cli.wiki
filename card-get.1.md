@@ -25,7 +25,7 @@ OPTIONS
          (required)  Global/Private Virgil Card identifier
 
         -e <arg>,  --public-key-id <arg>
-         Public Key identifier
+         Global/Private Public Key identifier
 
 
         -k <file>,  --key <file>
