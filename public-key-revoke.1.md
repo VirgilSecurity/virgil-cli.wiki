@@ -19,11 +19,11 @@ OPTIONS
 =======
 
         -f <file>,  --validated-identity <file>  (accepted multiple times)
-         (OR required)  Validated Identity for Private Virgil Card - see 'identity-confirm-private',
-                        for Global Virgil Card - see 'identity-confirm-global'
+         (OR required)  Validated Identity for Private Virgil Card - see 'virgil identity-confirm-private',
+                        for Global Virgil Card - see 'virgil identity-confirm-global'
              -- OR --
         -d <arg>,  --identity <arg>  (accepted multiple times)
-         (OR required)  Identity user
+         (OR required)  Use only for Private Virgil Card with unconfirmed identity
 
 
         -e <arg>,  --public-key-id <arg>
@@ -69,6 +69,11 @@ EXAMPLES
     public-key-id from Public Keys Service:
 
         virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d email:alice_main@domain.com -d email:alice_reserve@domain.com
+
+1.  Revoke a chain of Virgil Private Cards with unconfirmed identities connected by
+    public-key-id from Public Keys Service, with obfuscator identity value and/or type:
+
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -d <obfuscator_type>:<obfuscator_value_1> -d <obfuscator_type>:<obfuscator_value_2>
 
 SEE ALSO
 ========
