@@ -11,7 +11,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Return the Public Key by <_public-key-id_>
+Get Global/Private Virgil Public Key from the Public Key Service by <_public-key-id_>
 
 OPTIONS
 =======
