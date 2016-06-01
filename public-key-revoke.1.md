@@ -19,7 +19,8 @@ OPTIONS
 =======
 
         -f <file>,  --validated-identity <file>  (accepted multiple times)
-         (OR required)  ValidatedIdentity
+         (OR required)  Validated Identity for Private Virgil Card - see 'identity-confirm-private',
+                        for Global Virgil Card - see 'identity-confirm-global'
              -- OR --
         -d <arg>,  --identity <arg>  (accepted multiple times)
          (OR required)  Identity user
@@ -52,10 +53,16 @@ OPTIONS
 
 EXAMPLES
 ========
-1.  Revoke a chain of Virgil Global/Private Cards with confirmed identities connected by
+
+1.  Revoke a chain of Virgil Global Cards with confirmed identities connected by
     public-key-id from Public Keys Service:
 
-        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/validated-identity.txt
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/global-validated-identity.txt
+
+1.  Revoke a chain of Virgil Private Cards with confirmed identities connected by
+    public-key-id from Public Keys Service:
+
+        virgil public-key-revoke -e <public_key_id> -a <card_id> -k alice/private.key -f alice/private-validated-identity.txt
 
 1.  Revoke a chain of Virgil Private Cards with unconfirmed identities connected by
     public-key-id from Public Keys Service:
