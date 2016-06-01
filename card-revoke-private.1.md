@@ -19,10 +19,10 @@ OPTIONS
 =======
 
         -a <arg>,  --card-id <arg>
-         (required)  virgil Card identifier
+         (required)  Private Virgil Card identifier
 
         -f <file>,  --validated-identity <file>
-         Validated identity. See 'virgil identity-confirm-private'
+         Private Validated identity. See 'virgil identity-confirm-private'
 
         -k <file>,  --key <file>
          (required)  Private key
@@ -41,6 +41,7 @@ OPTIONS
 
         -h,  --help
          Displays usage information and exits.
+
 
 EXAMPLES
 ========
