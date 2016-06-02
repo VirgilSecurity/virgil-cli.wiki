@@ -40,7 +40,7 @@ On success, true is returned else false, if on -V, --VERBOSE
 EXAMPLES
 ========
 
-        virgil identity-valid -f validated-identity.txt
+        virgil identity-valid -f validated-identity.txt -V
 
 SEE ALSO
 ========
