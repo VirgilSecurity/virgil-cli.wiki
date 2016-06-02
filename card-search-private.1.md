@@ -22,10 +22,10 @@ OPTIONS
          Folder where Virgil Cards will be saved
 
         -d <arg>,  --identity <arg>
-         (required)  Identity value
+         (required)  Identity value or obfuscated identity value (see 'virgil hash')
 
         -t <arg>,  --identity-type <arg>
-         (required)  Identity type
+         (required)  Identity type or obfuscated identity type (see 'virgil hash')
 
         -u,  --unconfirmed
          Search the Cards including the Cards with an unconfirmed identity
@@ -49,9 +49,17 @@ EXAMPLES
 
         virgil card-search-private -d alice@gmail.com -t email -o alice/
 
-2.  Search for the Cards with a confirmed Identity and an unconfirmed Identity:
+1.  Search for the Cards with a confirmed Identity and an unconfirmed Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice-with-unconfirmed-identity/ -u
+
+1. Search for Private Virgil Cards with a confirmed Identity:
+
+        virgil card-search-private -d <obfuscated_value> -t <obfuscated_type> -o alice/
+
+1. Search for Private Virgil Cards with a confirmed Identity and an uncorfirmaed Identity:
+
+        virgil card-search-private -d <obfuscated_value> -t <obfuscated_type> -o alice/ -u
 
 SEE ALSO
 ========
