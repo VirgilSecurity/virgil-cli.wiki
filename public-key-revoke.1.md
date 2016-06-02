@@ -1,7 +1,7 @@
 NAME
 ====
 
-**public-key-revoke** -- revoke the Global/Private Virgil Cards from the Public Keys Service
+**public-key-revoke** -- revoke a group of Global/Private Virgil Cards from the Public Keys Service
 
 SYNOPSIS
 ========
@@ -12,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Revoke a group of Global/Private Cards from the Public Keys Service connected by
+Revoke a group of Global/Private Virgil Cards from the Public Keys Service connected by
 public-key-id + card-id of one of the Cards from the group
 
 OPTIONS
