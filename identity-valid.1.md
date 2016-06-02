@@ -35,7 +35,7 @@ OPTIONS
 RETURN VALUE
 ============
 
-On success, true is returned else false.
+On success, true is returned else false, if on -V, --VERBOSE
 
 EXAMPLES
 ========
