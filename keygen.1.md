@@ -6,11 +6,10 @@ NAME
 SYNOPSIS
 ========
 
-       virgil keygen  [-o <file>] [-a <bp256r1|bp384r1|bp512r1|secp192r1|secp224r1
-               |secp256r1|secp384r1|secp521r1|secp192k1|secp224k1|secp256k1
-               |ed25519|rsa3072|rsa4096|rsa8192>] [-p <arg>]
-               [--no-password-input] [-V] [--] [--version] [-h]
-          [-h]
+        virgil keygen [-o *file*] [-a *bp256r1|bp384r1|bp512r1|secp192r1|secp224r1
+                   |secp256r1|secp384r1|secp521r1|secp192k1|secp224k1|secp256k1
+                   |rsa3072|rsa4096|rsa8192*] [-p *arg*] [-V] [--] [--version]
+                   [-h]
 
 DESCRIPTION
 ===========
@@ -28,7 +27,7 @@ OPTIONS
           |rsa8192>,  --algorithm <bp256r1|bp384r1|bp512r1|secp192r1|secp224r1
           |secp256r1|secp384r1|secp521r1|secp192k1|secp224k1|secp256k1|ed25519
           |rsa3072|rsa4096|rsa8192>
-         Generate elliptic curve key or RSA key with one of the following
+         Generate elliptic curve key or RSA key with oneof the following
          positions:
 
             * bp256r1 - 256-bits Brainpool curve;
@@ -83,7 +82,8 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Generate Curve25519 Private Key(default), your password will be requested:
+1.  Generate Elliptic 384-bits NIST Curve Private Key(default), your
+    password will be requested:
 
         virgil keygen -o private.key
 
@@ -91,11 +91,12 @@ EXAMPLES
 
         virgil keygen -o private.key -p STRONGPASS
 
-3.  Generate Elliptic 521-bits NIST Curve Private Key, your password will be requested:
+3.  Generate Elliptic 521-bits NIST Curve Private Key, your password
+    will be requested:
 
         virgil keygen -o private.key -a secp521r1
 
-4.  Generate 8192-bits RSA Private Key, your password will be requested:
+4.  Generate RSA Private Key, your password will be requested:
 
         virgil keygen -a rsa8192 -o private.key
 

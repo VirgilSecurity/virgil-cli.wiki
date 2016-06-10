@@ -14,8 +14,8 @@ DESCRIPTION
 
 The utility allows you to encrypt data with a password or combination of
 Public Key + recipient-id. recipient-id is an identifier which will be
-connected with the Public Key. If a *sender* has a Card, his recipient-id is
-the Card's id. Also, the Public Keys is saved in the Card.
+connected with Public Key. If a *sender* has a Card, his recipient-id is
+the Card's id. Also Public Keys is saved in the Card.
 
 OPTIONS
 =======
@@ -53,11 +53,11 @@ OPTIONS
 
             * if password, then <value> - recipient's password;
 
-            * if id, then <value> - recipient's UUID associated with the Virgil
+            * if id, then <value> - recipient's UUID associated with Virgil
 
              Card identifier;
 
-            * if vcard, then <value> - recipient's Virgil Card file
+            * if vcard, then <value> - recipient's the Virgil Card file
 
               stored locally;
 
@@ -67,8 +67,8 @@ OPTIONS
                 pubkey:bob/public.key:ForBob.
 
             * if private, then set type:value for searching Private Virgil
-                Card[s] with confirmed identity (see 'virgil card-create-private').  
-                For example: private:<obfuscator_type>:<obfuscator_value> (obfuscator - see 'virgil hash')
+                Card[s]  with confirmed identity (see 'virgil card-create-private').
+                For example: private:<obfuscated_type>:<obfuscated_value> ( obfiscator - see 'virgil hash')
 
 EXAMPLES
 ========
@@ -83,15 +83,20 @@ EXAMPLES
 
         virgil encrypt -i plain.txt -o plain.txt.enc private:email:bob@domain.com
 
-3.  Alice encrypts the data for Bob and Tom using their emails:
+3.  Alice encrypts the data for Bob using his email (searching the
+    Private Virgil Card\[s\]):
+
+        virgil encrypt -i plain.txt -o plain.txt.enc private:<obfuscated_type>:<obfuscated_value>
+
+4.  Alice encrypts the data for Bob and Tom using their emails:
 
         virgil encrypt -i plain.txt -o plain.txt.venc email:bob@domain.com email:tom@domain.com
 
-4.  Alice encrypts the data with a password:
+5.  Alice encrypts the data with a password:
 
         virgil encrypt -i plain.txt -o plain.txt.venc password:strong_password
 
-5.  Alice encrypts the data with a combination of Public Key +
+6.  Alice encrypts the data with a combination of Public Key +
     recipient-id:
 
         virgil encrypt -i plain.txt -o plain.txt.venc pubkey:public.key:ForBob

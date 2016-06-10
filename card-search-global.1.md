@@ -1,8 +1,8 @@
 NAME
 ====
 
-**card-search-global** -- search for a Global Virgil Card from the Virgil Keys Service
-
+**card-search-global** -- the global search for the applications Virgil
+Card\[s\]
 
 SYNOPSIS
 ========
@@ -15,8 +15,8 @@ DESCRIPTION
 
 Search for a Global Virgil Card from the Virgil Keys Service by:
 
-1. application_name - search an application Virgil Global Card
-1. email - search a Virgil Global Card
+1.  application\_name - search an application Virgil Global Card
+2.  email - search a Virgil Global Card
 
 OPTIONS
 =======
@@ -50,11 +50,12 @@ EXAMPLES
 
         virgil card-search-global -e alice@mailinator.com -o alice/
 
-2.  The global search for application Global Virgil Cards by application name:
+2.  The global search for application Global Virgil Cards by application
+    name:
 
-        virgil card-search-global -c <app_name> -o app_cards/
+        virgil card-search-global -c <app_name> -o all_app_cards/
 
-3. Get all application cards:
+3.  Get all application cards:
 
         virgil card-search-global -c "com.virgilsecurity.*" -o all_app_cards/
 

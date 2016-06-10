@@ -1,7 +1,7 @@
 NAME
 ====
 
-**card-search-private** -- search for the Private Virgil Card\[s\] from
+**card-search-private** -- search for a Private Virgil Card\[s\] from
 the Virgil Keys Service
 
 SYNOPSIS
@@ -19,7 +19,7 @@ OPTIONS
 =======
 
         -o <arg>,  --out <arg>
-         Folder where Virgil Cards will be saved
+         Folder in which will be saved a Virgil Cards
 
         -d <arg>,  --identity <arg>
          (required)  Identity value or obfuscated identity value (see 'virgil hash')
@@ -28,7 +28,7 @@ OPTIONS
          (required)  Identity type or obfuscated identity type (see 'virgil hash')
 
         -u,  --unconfirmed
-         Search the Cards including the Cards with an unconfirmed identity
+         Search Cards include unconfirmed identity
 
         -V,  --VERBOSE
          Show detailed information
@@ -45,19 +45,21 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Search for the Private Virgil Card[s] with a confirmed Identity:
+1.  Search for Private Virgil Cards with a confirmed Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice/
 
-1.  Search for the Cards with a confirmed Identity and an unconfirmed Identity:
+2.  Search for Cards with a confirmed Identity and an uncorfirmaed
+    Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice-with-unconfirmed-identity/ -u
 
-1. Search for Private Virgil Cards with a confirmed Identity:
+3.  Search for Private Virgil Cards with a confirmed Identity:
 
         virgil card-search-private -d <obfuscated_value> -t <obfuscated_type> -o alice/
 
-1. Search for Private Virgil Cards with a confirmed Identity and an uncorfirmaed Identity:
+4.  Search for Private Virgil Cards with a confirmed Identity and an
+    uncorfirmaed Identity:
 
         virgil card-search-private -d <obfuscated_value> -t <obfuscated_type> -o alice/ -u
 

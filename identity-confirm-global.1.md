@@ -22,9 +22,10 @@ receive a validated-identity. **validated-identity** consists of
 operations:
 
 1.  create a Global Virgil Card. See 'virgil card-create-global';
-2.  revoke a Global Virgil Card, a group of Cards. See 'virgil card-revoke-global',
-'virgil public-key-revoke';
-3.  get a Private key from the Private Keys Service. See 'virgil private-key-get'.
+2.  revoke a Global Virgil Card, a group of Cards. See 'virgil
+    card-revoke-global', 'virgil public-key-revoke-global';
+3.  get a Private key from the Private Keys Service. See
+    'virgil private-key-get'.
 
 OPTIONS
 =======
@@ -33,13 +34,13 @@ OPTIONS
          Validated identity. If omitted, stdout is used.
 
         -d <arg>,  --identity <arg>
-         Identity email
+         Identity email:alice@domain.com
 
-        --action-id <file> 
-         The action identifier that was obtained on verification step, see 'virgil identity-verify'
+        --action-id <file>
+         Action id.
 
         --confirmation-code <arg>
-         The confirmation code that was recived on email box, see 'virgil identity-verify'
+         Confirmation code
 
         -t <int>,  --time-to-live <int>
          Time to live, by default = 3600.
@@ -70,7 +71,7 @@ On success, *validated identity model*:
         "validation_token": *validation_token*
     }
 
-is returned. On error, throw an exception.
+is returned. On error, throw exeption.
 
 EXAMPLES
 ========
@@ -83,7 +84,7 @@ EXAMPLES
 2.  Identity confirmation with requests number limit = 10 and time
     validity limit = 60:
 
-        virgil identity-confirm-global -d email:alice@gmail.com -o validated-identity.txt -t 60 -c 10
+        virgil identity-confirm-global -d email:alice@gmail.com -o validated-identity.txt -l 60 -c 10
 
 3.  Identity confirmation with requests number limit = 2 and time
     validity limit = 3600:

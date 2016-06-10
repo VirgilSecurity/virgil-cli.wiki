@@ -12,20 +12,20 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Return a Private/Global Virgil Card by card-id or a group of Private/Global Cards connected with
+Return a Card by card-id or a group of Cards connected with
 public-key-id
 
 OPTIONS
 =======
 
         -o <arg>,  --out <arg>
-         The folder in which will be saved the Virgil Cards
+         Folder in which will be saved a Virgil Cards
 
         -a <arg>,  --card-id <arg>
          (required)  Global/Private Virgil Card identifier
 
         -e <arg>,  --public-key-id <arg>
-         Global/Private Public Key identifier
+         Public Key identifier
 
 
         -k <file>,  --key <file>
@@ -51,10 +51,10 @@ EXAMPLES
 
 1.  Return a Private/Global Virgil Card by card-id:
 
-        virgil card-get -a <card_id> -o my.vcard
+        virgil card-get -a <card_id> -o cards/
 
-2.  Return a group of Private/Global Virgil Cards connected with public-key-id, card-id
-    belongs to one of the Cards:
+2.  Return a group of Private/Global Virgil Cards connected with
+    public-key-id, card-id belongs to one of the Cards:
 
         virgil card-get -a <card_id> -e <public_key_id> -k private.key -o cards/
 

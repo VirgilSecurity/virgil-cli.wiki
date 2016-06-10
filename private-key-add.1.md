@@ -18,33 +18,33 @@ General statements:
     the Public Keys Service.
 2.  Make sure that you have a public/private key pair and you have
     already uploaded the public key to the Public Keys Service.
-3.  Make sure that you have your private key on the local machine.
+3.  Make sure that you have your private key on local machine.
 4.  Make sure that you have registered an application at [Virgil
     Security, Inc](https://developer.virgilsecurity.com/account/signup).
 
 OPTIONS
 =======
 
-    -a <arg>,  --card-id <arg>
-     (required)  virgil Card identifier
+        -a <arg>,  --card-id <arg>
+         (required)  Global/Private Virgil Card identifier
 
-    -k <file>,  --key <file>
-     (required)  Private Key
+        -k <file>,  --key <file>
+         (required)  Private Key
 
-    -p <arg>,  --private-key-password <arg>
-     Password to be used for Private Key encryption.
+        -p <arg>,  --private-key-password <arg>
+         Password to be used for Private Key encryption.
 
-    -V,  --VERBOSE
-     Show detailed information
+        -V,  --VERBOSE
+         Show detailed information
 
-    --,  --ignore_rest
-     Ignores the rest of the labeled arguments following this flag.
+        --,  --ignore_rest
+         Ignores the rest of the labeled arguments following this flag.
 
-    --version
-     Displays version information and exits.
+        --version
+         Displays version information and exits.
 
-    -h,  --help
-     Displays usage information and exits.
+        -h,  --help
+         Displays usage information and exits.
 
 EXAMPLES
 ========

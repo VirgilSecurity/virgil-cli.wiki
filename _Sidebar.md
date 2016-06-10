@@ -26,7 +26,8 @@
     - [card-revoke-private](card-revoke-private.1)
 
 * Public key:
-    - [public-key-revoke](public-key-revoke.1)
+    - [public-key-revoke-global](public-key-revoke-global.1)
+    - [public-key-revoke-private](public-key-revoke-private.1)
     - [public-key-get](public-key-get.1)
 
 * Private key:
