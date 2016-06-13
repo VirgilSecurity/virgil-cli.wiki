@@ -34,16 +34,16 @@ OPTIONS
 =======
 
         -e <arg>,  --public-key-id <arg>
-         (OR required)  [Public key identifier](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#public-key-id)
+         (OR required)  Public key identifier
              -- OR --
         --public-key <file>
-         (OR required)  [Public key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#public-key)
+         (OR required)  Public key
 
         -d <arg>,  --identity <arg>
          (OR required)  Identity: email
              -- OR --
         -f <file>,  --validated-identity <file>
-         (OR required)  [Validated identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity) (see 'virgil
+         (OR required)  Validated identity (see 'virgil
          identity-confirm-global')
 
 
@@ -51,10 +51,10 @@ OPTIONS
          Virgil Card. If omitted, stdout is used.
 
         -k <file>,  --key <file>
-         (required)  [Private key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-key).
+         (required)  Private key.
 
         -p <arg>,  --private-key-password <arg>
-         [Password](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-key-password) to be used for private key encryption.
+         Password to be used for private key encryption.
 
         -V,  --VERBOSE
          Shows detailed information.
@@ -80,12 +80,12 @@ EXAMPLES
         virgil card-create-global -d alice@domain.com --public-key public.key -k alice/private.key -o alice/my_card.vcard
 
 3.  Create a connection with already existing Global Virgil Card, by
-    public-key-id:
+    [public-key-id](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#public-key-id):
 
         virgil card-create-global -f alice/validated_identity_global.txt -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
 
 4.  Create a connection with already existing Global Virgil Card,
-    by public-key-id. With confirming of identity:
+    by public-key-id. With Identity confirmation:
 
         virgil card-create-global -d alice@domain.com -e <pub_key_id> -k alice/private.key -o alice/my_card.vcard
 
