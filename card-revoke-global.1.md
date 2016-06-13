@@ -1,8 +1,7 @@
 NAME
 ====
 
-**card-revoke-global** -- revoke a Global Virgil Card from the Public
-Keys Service
+**card-revoke-global** -- revoke a global Virgil Card from the Keys Service.
 
 SYNOPSIS
 ========
@@ -13,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Revoke a Global Virgil Card from the Public Keys Service
+The utility allows you to revoke a global Virgil Card from the Keys Service.
 
 OPTIONS
 =======
@@ -25,18 +24,17 @@ OPTIONS
          (OR required)  Validated identity (see 'virgil
          identity-confirm-global')
 
-
         -a <arg>,  --card-id <arg>
-         (required)  virgil Card identifier
+         (required)  Virgil Card identifier.
 
         -k <file>,  --key <file>
-         (required)  Private key
+         (required)  Private key.
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for Private Key encryption.
+         Password to be used for private key encryption.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -50,11 +48,11 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Revoke a Global Virgil Card:
+1.  Revoke [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card):
 
         virgil card-revoke-global -a <card_id> -f validated-identities.txt -k private.key
 
-2.  Revoke a Global Virgil Card with a confirming identity:
+2.  Revoke a global Virgil Card with [a confirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity):
 
         virgil card-revoke-global -a <card_id> -d alice@domain.com -k alice/private.key
 
