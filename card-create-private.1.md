@@ -89,7 +89,7 @@ EXAMPLES
 
 3.  Create a Private Virgil Card with an unconfirmed Identity:
 
-        virgil card-create-private -d <identity_type>:<identity_value> --public_key alice/public.key -k alice/private.key -o alice/anonim_card1.vcard
+        virgil card-create-private -d <identity_type>:<identity_value> --public-key alice/public.key -k alice/private.key -o alice/anonim_card1.vcard
 
 4.  Create a connection with an already existing a Private Virgil Card
     with an unconfirmed Identity by public-key-id:
