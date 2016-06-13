@@ -30,7 +30,7 @@ OPTIONS
 
         -a <sha1|sha224|sha256|sha384|sha512>,  --algorithm <sha1|sha224|sha256
           |sha384|sha512>
-         Generate hash with oneof the following positions:
+         Generate hash with one of the following positions:
 
             * sha1 -   secure Hash Algorithm 1;
 
