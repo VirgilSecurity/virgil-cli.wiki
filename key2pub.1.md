@@ -1,7 +1,7 @@
 NAME
 ====
 
-**key2pub** -- get Public Key from the Private Key Service
+**key2pub** -- get a public key from the Private Key Service.
 
 SYNOPSIS
 ========
@@ -11,7 +11,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Get Public Key from the given Private Key
+The utility allows you to extract [a public key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#public-key) from [the private key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-key).
 
 OPTIONS
 =======
@@ -23,10 +23,10 @@ OPTIONS
          Public key. If omitted, stdout is used.
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for Private Key encryption.
+         Password to be used for private key encryption.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
