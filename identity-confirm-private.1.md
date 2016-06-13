@@ -14,14 +14,14 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Provides a helper methods to generate validation token based on
+Provides helper methods to generate validation token based on
 application's private key. It is required for the following operations:
 
-1.  create a Private Virgil Card with a confirmed Identity. See 'virgil
+1.  Create [a private Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-virgil-card) with [a confirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity). See 'virgil
     card-create-private';
-2.  revoke a Private Virgil Card, a group of Cards. See 'virgil
+2.  Revoke a private Virgil Card, a group of Cards. See 'virgil
     card-revoke-private', 'virgil public-key-revoke-private';
-3.  get a Private key from the Private Keys Service. See
+3.  Get a private key from the Private Keys Service. See
     'virgil private-key-get'.
 
 OPTIONS
@@ -31,19 +31,19 @@ OPTIONS
          A Validation-token. If omitted, stdout is used.
 
         -d <arg>,  --identity <arg>
-         (required)  Identity value
+         (required)  Identity value.
 
         -t <arg>,  --identity-type <arg>
-         (required)  Identity type
+         (required)  Identity type.
 
         --app-key <file>
-         (required)  Application Private key
+         (required)  Application Private key.
 
         --app-key-password <arg>
          Password to be used for Application Private Key encryption.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -81,16 +81,16 @@ On success, *validated identity model*:
             "validation_token": *validation_token*
         }
 
-is returned. On error, throw exeption.
+is returned. On error, exception is thrown.
 
 EXAMPLES
 ========
 
-1.  Generate validation-token:
+1.  Generate [a validation token](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#validation-token):
 
         virgil identity-confirm-private -d alice@domain.com -t email -o validated-identity-private.txt --app-key application-private.key
 
-2.  Generate validation-token with obfuscated identity:
+2.  Generate a validation token with obfuscated identity:
 
         virgil identity-confirm-private -d <obfuscate_value> -t <obfuscate_type> -o validated-identity-private.txt --app-key application-private.key
 
