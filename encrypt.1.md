@@ -1,7 +1,7 @@
 NAME
 ====
 
-**encrypt** -- encrypt data for given recipients
+**encrypt** -- encrypt data for provided recipients.
 
 SYNOPSIS
 ========
@@ -12,10 +12,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-The utility allows you to encrypt data with a password or combination of
-Public Key + recipient-id. recipient-id is an identifier which will be
-connected with Public Key. If a *sender* has a Card, his recipient-id is
-the Card's id. Also Public Keys is saved in the Card.
+The utility allows you to encrypt data with a password or a combination of
+[public key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#public-key) + [`recipient-id`](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#recipients-identifier). 
+
+`recipient-id` is an identifier which will be
+associated with the public key. If a *sender* has [a Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#virgil-card), his recipient-id is the Card's id. Public key is saved in the Card.
 
 OPTIONS
 =======
@@ -28,10 +29,10 @@ OPTIONS
 
         -c <file>,  --content-info <file>
          Content info - meta information about encrypted data. If omitted,
-         becomes a part of the encrypted data.
+         it becomes a part of the encrypted data.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -73,22 +74,22 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Alice encrypts the data for Bob using his email (searching the
-    Global Virgil Card\[s\]):
+1.  Alice encrypts *plain.txt* for Bob using his email (searching the
+    Global Virgil Card\(s\)):
 
         virgil encrypt -i plain.txt -o plain.txt.enc email:bob@domain.com
 
-2.  Alice encrypts the data for Bob using his email (searching the
-    Private Virgil Card\[s\]):
+2.  Alice encrypts *plain.txt* for Bob using his email (searching the
+    Private Virgil Card\(s\)):
 
         virgil encrypt -i plain.txt -o plain.txt.enc private:email:bob@domain.com
 
-3.  Alice encrypts the data for Bob using his email (searching the
-    Private Virgil Card\[s\]):
+3.  Alice encrypts *plain.txt* for Bob using his email (searching the
+    Private Virgil Card\(s\)):
 
         virgil encrypt -i plain.txt -o plain.txt.enc private:<obfuscated_type>:<obfuscated_value>
 
-4.  Alice encrypts the data for Bob and Tom using their emails:
+4.  Alice encrypts *plain.txt* for Bob and Tom using their emails:
 
         virgil encrypt -i plain.txt -o plain.txt.venc email:bob@domain.com email:tom@domain.com
 
@@ -96,8 +97,8 @@ EXAMPLES
 
         virgil encrypt -i plain.txt -o plain.txt.venc password:strong_password
 
-6.  Alice encrypts the data with a combination of Public Key +
-    recipient-id:
+6.  Alice encrypts *plain.txt* with a combination of Public Key +
+    `recipient-id`:
 
         virgil encrypt -i plain.txt -o plain.txt.venc pubkey:public.key:ForBob
 
