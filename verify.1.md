@@ -1,7 +1,7 @@
 NAME
 ====
 
-**verify** -- verify data and signature
+**verify** -- verify data and signature.
 
 SYNOPSIS
 ========
@@ -12,8 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Verify data and signature with given user's identifier or with its
-Public Key.
+The utility allows you to verify data and signature with a provided user's identifier or with his public key.
 
 OPTIONS
 =======
@@ -25,7 +24,7 @@ OPTIONS
          Verification result: success | failure. If omitted, stdout is used.
 
         --return-status
-         Only return status, ignore '-o, --out'
+         Just returns status, ignores '-o, --out'
 
         -s <file>,  --sign <file>
          (required)  Digest sign.
@@ -37,18 +36,18 @@ OPTIONS
 
          where:
 
-            * if id, then <value> - recipient's UUID associated with Virgil Card
+            * if id, then <value> - recipient's UUID associated with a Virgil Card
          identifier;
 
             * if vcard, then <value> - recipient's Virgil Card/Cards file
 
               stored locally;
 
-            * if pubkey, then <value> - recipient's Public Key.
+            * if pubkey, then <value> - recipient's public key.
 
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
