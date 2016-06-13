@@ -1,8 +1,7 @@
 NAME
 ====
 
-**card-revoke-private** -- revoke a Private Virgil Card from the Public
-Keys Service
+**card-revoke-private** -- revoke [a private Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-virgil-card) from the Keys Service.
 
 SYNOPSIS
 ========
@@ -13,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Revoke a Private Virgil Card from the Public Keys Service
+The utility allows you to revoke a Private Virgil Card from the Keys Service.
 
 OPTIONS
 =======
@@ -25,13 +24,13 @@ OPTIONS
          Private Validated identity. See 'virgil identity-confirm-private'
 
         -k <file>,  --key <file>
-         (required)  Private key
+         (required)  Private key.
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for Private Key encryption.
+         Password to be used for private key encryption.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -45,11 +44,11 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Revoke a Private Virgil Card with a confirmed identity:
+1.  Revoke a private Virgil Card with [a confirmed identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity):
 
         virgil card-revoke -a <card_id> -f validated-identities.txt -k private.key
 
-2.  Revoke Virgil Card with an unconfirmed identity:
+2.  Revoke Virgil Card with [an unconfirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#unconfirmed-identity):
 
         virgil card-revoke -a <card_id> -k private.key
 
