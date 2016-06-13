@@ -1,7 +1,7 @@
 NAME
 ====
 
-**identity-verify** -- verify an Identity for Global Virgil Card
+**identity-verify** -- verify an Identity for [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card).
 
 SYNOPSIS
 ========
@@ -11,22 +11,23 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Verify an Identity for Global Virgil Card
 
-1.  Send confirmation\_code on the email
-2.  Return action\_id, need to for 'virgil identity-confirm-global'
+The utility allows you to verify an Identity for a global Virgil Card with such steps:
+
+1. Send a `confirmation_code` to an email.
+1. Get an `action_id` as a result.
 
 OPTIONS
 =======
 
         -d <arg>,  --identity <arg>
-         (required)  Identity email
+         (required)  Identity email.
 
         -o <file>,  --out <file>
          Action id. If omitted stdout is used.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -40,9 +41,10 @@ OPTIONS
 RETURN VALUE
 ============
 
-On success, *action\_id* is returned. On error, throw exeption.
+On success, [*action_id*](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#action-id) is returned. On error, exception is thrown.
 
-EXAMPLES
+
+EXAMPLE
 ========
 
         virgil identity-verify -d email:user@domain.com
