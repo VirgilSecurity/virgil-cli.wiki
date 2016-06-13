@@ -2,7 +2,7 @@ NAME
 ====
 
 **hash** -- derives the obfuscated data from incoming parameters using
-PBKDF function.
+[PBKDF function](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#pbkdf-function).
 
 SYNOPSIS
 ========
@@ -30,7 +30,7 @@ OPTIONS
 
         -a <sha1|sha224|sha256|sha384|sha512>,  --algorithm <sha1|sha224|sha256
           |sha384|sha512>
-         Generate hash with one of the following positions:
+         Generate hash with one of the following options:
 
             * sha1 -   secure Hash Algorithm 1;
 
@@ -47,7 +47,7 @@ OPTIONS
          The count of iterations. Default - 2048
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -61,11 +61,11 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Generate hash (alg - sha384, iterations - 2048 default):
+1.  Generate hash (algorithm - sha384; number of iterations - 2048 default):
 
         virgil hash -i data.txt -o obfuscated_data.txt -s data_salt.txt
 
-2.  Generate hash sha512 and count of iterations - 4096:
+2.  Generate hash (algorithm - sha512; number of iterations - 4096):
 
         virgil hash -i data.txt -o obfuscated_data.txt -s data_salt.txt -a sha512 -c 4096
 
