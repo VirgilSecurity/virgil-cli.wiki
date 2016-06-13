@@ -1,8 +1,7 @@
 NAME
 ====
 
-**card-search-global** -- the global search for the applications Virgil
-Card\[s\]
+**card-search-global** -- search for [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card) from the Virgil Keys Service.
 
 SYNOPSIS
 ========
@@ -13,26 +12,25 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Search for a Global Virgil Card from the Virgil Keys Service by:
+The utility allows you to search for a global Virgil Card from the Virgil Keys Service by:
 
-1.  application\_name - search an application Virgil Global Card
-2.  email - search a Virgil Global Card
+1. `application_name` - search an application global Virgil Card.
+1. `email` - search a global Virgil Card.
 
 OPTIONS
 =======
-
         -e <arg>,  --email <arg>
-         (OR required)  email
+         (OR required)  Email
              -- OR --
         -c <arg>,  --application-name <arg>
          (OR required)  Application name, name = 'com.virgilsecurity.*' - get
          all Cards
 
         -o <arg>,  --out <arg>
-         Folder in which will be saved a Virgil Cards
+         Folder where Virgil Cards will be saved.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -46,16 +44,15 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  The global search Global Virgil Cards by email:
+1.  Search for global Virgil Card by user's email:
 
         virgil card-search-global -e alice@mailinator.com -o alice/
 
-2.  The global search for application Global Virgil Cards by application
-    name:
+2.  Search for application global Virgil Card by application name:
 
         virgil card-search-global -c <app_name> -o all_app_cards/
 
-3.  Get all application cards:
+3. Get all application Cards:
 
         virgil card-search-global -c "com.virgilsecurity.*" -o all_app_cards/
 
