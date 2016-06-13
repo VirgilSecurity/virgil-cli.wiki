@@ -1,7 +1,7 @@
 NAME
 ====
 
-**private-key-get** -- get the Private Key from the Private Key Service
+**private-key-get** -- get a private key from the Private Keys Service.
 
 SYNOPSIS
 ========
@@ -12,24 +12,22 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Get the Private Key from the Private Key Service
+This utility allows you to get a private key from the Private Keys Service.
 
 OPTIONS
 =======
 
         -o <file>,  --out <file>
-        Private Key. If omitted, stdout is used.
+         Private key. If omitted, stdout is used.
 
         -a <arg>,  --card-id <arg>
-        (required)  Global/Private Virgil Card identifier
+         (required)  Virgil Card identifier.
 
         -f <file>,  --validated-identity <file>
-        (required)  Validated Identity for Private Virgil Card - see 'virgil
-        identity-confirm-private', for Global Virgil Card - see 'virgil
-        identity-confirm-global'
+         (required)  Validated identity.
 
         -V,  --VERBOSE
-        Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
         Ignores the rest of the labeled arguments following this flag.
@@ -40,10 +38,12 @@ OPTIONS
         -h,  --help
         Displays usage information and exits.
 
-EXAMPLES
+EXAMPLE
 ========
 
-        virgil private-key-get -a <card_id> -f validated_identity.txt -o private.vkey
+1. Get a private key from the Private Keys Service:
+
+        virgil private-key-get -a *card_id* -f validated_identity.txt -o private.vkey
 
 SEE ALSO
 ========
