@@ -1,8 +1,8 @@
 NAME
 ====
 
-**card-search-private** -- search for a Private Virgil Card\[s\] from
-the Virgil Keys Service
+**card-search-private** -- search for [a private Virgil Card\(s\)](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-virgil-card) from
+the Keys Service.
 
 SYNOPSIS
 ========
@@ -13,13 +13,13 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Search for a Private Virgil Card from the Virgil Keys Service
+The utility allows you to search for a private Virgil Card from the Virgil Keys Service.
 
 OPTIONS
 =======
 
         -o <arg>,  --out <arg>
-         Folder in which will be saved a Virgil Cards
+         Folder where Virgil Cards will be saved.
 
         -d <arg>,  --identity <arg>
          (required)  Identity value or obfuscated identity value (see 'virgil hash')
@@ -28,10 +28,10 @@ OPTIONS
          (required)  Identity type or obfuscated identity type (see 'virgil hash')
 
         -u,  --unconfirmed
-         Search Cards include unconfirmed identity
+         Includes unconfirmed identities into Cards search.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -45,7 +45,7 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Search for Private Virgil Cards with a confirmed Identity:
+1.  Search for private Virgil Cards with a confirmed Identity:
 
         virgil card-search-private -d alice@gmail.com -t email -o alice/
 
