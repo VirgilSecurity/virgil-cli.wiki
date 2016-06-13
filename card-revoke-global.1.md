@@ -52,7 +52,7 @@ EXAMPLES
 
         virgil card-revoke-global -a <card_id> -f validated-identities.txt -k private.key
 
-2.  Revoke a global Virgil Card. After entering your email confirmation_code will be sent to you, you have to enter it to revoke card. 
+2.  Revoke [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card). After entering your email confirmation code will be sent to you, you have to enter it to revoke card. 
 
         virgil card-revoke-global -a <card_id> -d alice@domain.com -k alice/private.key
 
