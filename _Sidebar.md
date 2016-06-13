@@ -1,5 +1,5 @@
 * [Quickstart](Home)
-* [virgil](virgil.1)
+* [Virgil](virgil.1)
 
 * Base:
     - [encrypt](encrypt.1)
