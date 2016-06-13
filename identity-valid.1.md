@@ -1,5 +1,6 @@
 NAME
 ====
+> *What is this?*
 
 **identity-validate** -- check *validated-identity* received by
 *identity-confirm-global*

@@ -1,8 +1,9 @@
 NAME
 ====
 
-**card-search-private** -- search for a Private Virgil Card\[s\] from
-the Virgil Keys Service
+**card-search-private** -- search for a private Virgil Card\(s\) from
+the Keys Service.
+> From or in the service?
 
 SYNOPSIS
 ========
@@ -13,25 +14,35 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Search for a Private Virgil Card from the Virgil Keys Service
+The utility allows you to search for a private Virgil Card from the Virgil Keys Service.
+> *From or in Keys Service? We are repeating info from above*
 
 OPTIONS
 =======
+> *Don't like how it is formatted - one big block*
 
         -o <arg>,  --out <arg>
-         Folder in which will be saved a Virgil Cards
+         Folder where Virgil Cards will be saved.
 
         -d <arg>,  --identity <arg>
+<<<<<<< Updated upstream
          (required)  Identity value or obfuscated identity value (see 'virgil hash')
 
         -t <arg>,  --identity-type <arg>
          (required)  Identity type or obfuscated identity type (see 'virgil hash')
+=======
+         (required)  Identity value.
+
+        -t <arg>,  --identity-type <arg>
+         (required)  Identity type.
+>>>>>>> Stashed changes
 
         -u,  --unconfirmed
-         Search Cards include unconfirmed identity
+         Includes unconfirmed identities into Cards search.
+ > *Do we still use them?*
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -45,12 +56,19 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Search for Private Virgil Cards with a confirmed Identity:
+1.  Search for private Virgil Cards with a confirmed Identity:
+> *Do we still use them?*
 
         virgil card-search-private -d alice@gmail.com -t email -o alice/
 
+<<<<<<< Updated upstream
 2.  Search for Cards with a confirmed Identity and an uncorfirmaed
     Identity:
+=======
+2.  Search for Cards with a confirmed Identity and
+    uncorfirmed Identity.
+> *Do we still use them?*
+>>>>>>> Stashed changes
 
         virgil card-search-private -d alice@gmail.com -t email -o alice-with-unconfirmed-identity/ -u
 

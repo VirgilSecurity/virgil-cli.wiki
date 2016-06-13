@@ -1,7 +1,7 @@
 NAME
 ====
 
-**card-get** -- return Global/Private Virgil Card\[s\]
+**card-get** -- return global/private Virgil Card\(s\)
 
 SYNOPSIS
 ========
@@ -12,30 +12,39 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
+<<<<<<< Updated upstream
 Return a Card by card-id or a group of Cards connected with
 public-key-id
+=======
+The utility allows you to get a private/global Virgil Card by `card-id` or a group of private/global Cards connected with a `public-key-id`.
+> *Interconnected Cards? Or they are connected with one public-key-id?*
+>>>>>>> Stashed changes
 
 OPTIONS
 =======
 
         -o <arg>,  --out <arg>
-         Folder in which will be saved a Virgil Cards
+         Folder where Virgil Cards will be saved.
 
         -a <arg>,  --card-id <arg>
+<<<<<<< Updated upstream
          (required)  Global/Private Virgil Card identifier
+=======
+         (required)  Virgil Card identifier.
+>>>>>>> Stashed changes
 
         -e <arg>,  --public-key-id <arg>
-         Public Key identifier
+         Public key identifier.
 
 
         -k <file>,  --key <file>
-         Private key
+         Private key.
 
         -p <arg>,  --private-key-password <arg>
          Password to be used for Private Key encryption.
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -49,12 +58,16 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Return a Private/Global Virgil Card by card-id:
+1.  Return a private/global Virgil Card by card-id:
 
         virgil card-get -a <card_id> -o cards/
 
+<<<<<<< Updated upstream
 2.  Return a group of Private/Global Virgil Cards connected with
     public-key-id, card-id belongs to one of the Cards:
+=======
+2.  Return a group of private/global Virgil Cards connected with `public-key-id`, `card-id` belongs to one of the Cards:
+>>>>>>> Stashed changes
 
         virgil card-get -a <card_id> -e <public_key_id> -k private.key -o cards/
 

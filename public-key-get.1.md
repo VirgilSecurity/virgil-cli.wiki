@@ -1,8 +1,12 @@
 NAME
 ====
 
+<<<<<<< Updated upstream
 **public-key-get** -- get Global/Private Virgil Public Key from the
 Public Key Service
+=======
+**public-key-get** -- return a public key.
+>>>>>>> Stashed changes
 
 SYNOPSIS
 ========
@@ -12,13 +16,18 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
+<<<<<<< Updated upstream
 Get Global/Private Virgil Public Key from the Public Key Service by
 Public Key id
+=======
+This utility allows you to get a public key by its `public-key-id`.
+>>>>>>> Stashed changes
 
 OPTIONS
 =======
 
         -o <file>,  --out <file>
+<<<<<<< Updated upstream
         virgil Public Key. If omitted, stdout is used.
 
         -e <arg>,  --public-key-id <arg>
@@ -27,6 +36,16 @@ OPTIONS
 
         -V,  --VERBOSE
         Show detailed information
+=======
+         Virgil public key. If omitted, stdout is used.
+
+        -e <arg>,  --public-key-id <arg>
+         (required)  Public key identifier.
+
+
+        -V,  --VERBOSE
+         Shows detailed information.
+>>>>>>> Stashed changes
 
         --,  --ignore_rest
         Ignores the rest of the labeled arguments following this flag.
@@ -37,8 +56,9 @@ OPTIONS
         -h,  --help
         Displays usage information and exits.
 
-EXAMPLES
+EXAMPLE
 ========
+1. Get a public key by its `public-key-id`:
 
         virgil public-key-get -o public.vkey -e <public_key_id>
 

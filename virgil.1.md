@@ -1,7 +1,7 @@
 NAME
 ====
 
-**virgil** -- command line tool for using Virgil Security full stack
+**Virgil** -- command line tool for using Virgil Security full stack
 functionality.
 
 SYNOPSIS
@@ -23,6 +23,7 @@ COMMON COMMANDS
 ===============
 
 **keygen**  
+<<<<<<< Updated upstream
 Generate Private Key with given parameters.
 
 **key2pub**  
@@ -30,9 +31,25 @@ Extract Public Key from the Private Key.
 
 **encrypt**  
 Encrypt data for given recipients which can be defined by Virgil Keys
+=======
+Generate a private key with provided parameters.
+
+**key2pub**  
+Extract a public key from the private key.
+> *Don't like how it sounds*
+> 
+> Get a public key using the private key.
+
+**encrypt**  
+Encrypt data for given recipients who can be defined by their Virgil Keys
+>>>>>>> Stashed changes
 and by passwords.
+> *Which keys?*
+> 
+> *Multiple recipients?*
 
 **decrypt**  
+<<<<<<< Updated upstream
 Decrypt data for given recipient which can be defined by Virgil Public
 Key or by password.
 
@@ -41,6 +58,19 @@ Sign data with Private Key.
 
 **verify**  
 Verify data and signature with Public Key.
+=======
+Decrypt data for a given recipient who can be defined by his Virgil public
+key or by his password.
+> *Single recipient?*
+> 
+> *Why Virgil public key? Not just public key?*
+
+**sign**  
+Sign data with the private key.
+
+**verify**  
+Verify data and signature with the public key.
+>>>>>>> Stashed changes
 
 **hash**  
 Derives the obfuscated data from incoming parameters using
@@ -50,16 +80,26 @@ IDENTITY SERVICE COMMANDS
 =========================
 
 **identity-confirm-global**  
+<<<<<<< Updated upstream
 Confirmation of the Identity. Returns validation\_token which is
 required for operations with Cards and confirmed identity:
+=======
+Confirmation of the Identity. Returns the validation\_token which is
+required for the operations with Virgil Global Cards and the confirmed identity:
+>>>>>>> Stashed changes
 
 1.  `card-create-global(1)`;
 2.  `card-revoke-global(1)`;
 3.  `public-key-revoke-global(1)`.
 
 **identity-confirm-private**  
+<<<<<<< Updated upstream
 Confirmation of the Identity. Returns validation\_token which is
 required for operations with Cards and confirmed identity:
+=======
+Confirmation of the Identity. Returns the validation\_token which is
+required for the operations with Virgil Private Cards and the confirmed identity:
+>>>>>>> Stashed changes
 
 1.  `card-create-private(1)`;
 2.  `card-revoke-private(1)`;
@@ -71,6 +111,7 @@ Verify an identity Returns action\_id.
 **identity-validate**  
 Validates the passed token. Checks whether validation\_token is valid.
 It has time and usage limits.
+> Checks whether time and usage limits for validation\_token are not exceeded.
 
 KEYS SERVICE COMMANDS
 =====================
@@ -92,26 +133,40 @@ VIRGIL CARD SERVICE COMMANDS
 **card-create-global**  
 Create a Global Virgil Card. Creates a Global Virgil Card. This means
 identity-verify; identity-confirm-global.
+> *WAT? Means?*
 
 **card-create-private**  
 Create a Private Virgil Card. Creates a Private Virgil Card. This
 means identity-confirm-private.
+> *WAT? Means?*
 
 **card-search-global**  
 Search Card by email or application name search
 
 **card-search-private**  
+<<<<<<< Updated upstream
 Search Card by type:value; search including Cards with unconfirmed
 Identity;
+=======
+Search the Card by the `type:value`. Search includes the Private Cards with an unconfirmed Identity;  
+> *No more confirmed/unconfirmed Identities*
+>>>>>>> Stashed changes
 
 **card-get**  
 Get user's Virgil Card from the Virgil Keys service.
 
 **card-revoke-private**  
+<<<<<<< Updated upstream
 Revoke a Private Virgil Card by card-id.
 
 **card-revoke-global**  
 Revoke a Global Virgil Card by card-id.
+=======
+Revoke a Private Virgil Card by the card-id.
+
+**card-revoke-global**  
+Revoke a Global Virgil Card by the card-id.
+>>>>>>> Stashed changes
 
 PRIVATE KEYS SERVICE COMMANDS
 =============================
