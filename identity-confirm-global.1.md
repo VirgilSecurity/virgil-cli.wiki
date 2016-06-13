@@ -1,7 +1,7 @@
 NAME
 ====
 
-**identity-confirm-global** -- confirm identity for a Global Virgil Card
+**identity-confirm-global** -- confirm identity for [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card).
 
 SYNOPSIS
 ========
@@ -16,15 +16,15 @@ DESCRIPTION
 It is required to pass **identity-confirm** if you want to confirm your
 Identity so that other people can be sure that a received signature,
 encrypted data came from you. After entering your email
-*confirmation\_code* will be sent to you, you have to enter it to
-receive a validated-identity. **validated-identity** consists of
+[*confirmation\_code*](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmation-code) will be sent to you, you have to enter it to
+receive [a validated Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity). **validated-identity** consists of
 *validation\_token* and your Identity. It is required for the following
 operations:
 
-1.  create a Global Virgil Card. See 'virgil card-create-global';
-2.  revoke a Global Virgil Card, a group of Cards. See 'virgil
+1.  Create a Global Virgil Card. See 'virgil card-create-global';
+2.  Revoke a Global Virgil Card, a group of Cards. See 'virgil
     card-revoke-global', 'virgil public-key-revoke-global';
-3.  get a Private key from the Private Keys Service. See
+3.  Get a private key from the Private Keys Service. See
     'virgil private-key-get'.
 
 OPTIONS
@@ -71,7 +71,7 @@ On success, *validated identity model*:
         "validation_token": *validation_token*
     }
 
-is returned. On error, throw exeption.
+is returned. On error, exception is thrown.
 
 EXAMPLES
 ========
