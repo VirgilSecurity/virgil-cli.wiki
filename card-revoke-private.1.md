@@ -46,11 +46,11 @@ EXAMPLES
 
 1.  Revoke a private Virgil Card with [a confirmed identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity):
 
-        virgil card-revoke -a <card_id> -f validated-identities.txt -k private.key
+        virgil card-revoke-private -a <card_id> -f validated-identities.txt -k private.key
 
 2.  Revoke Virgil Card with [an unconfirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#unconfirmed-identity):
 
-        virgil card-revoke -a <card_id> -k private.key
+        virgil card-revoke-private -a <card_id> -k private.key
 
 SEE ALSO
 ========
