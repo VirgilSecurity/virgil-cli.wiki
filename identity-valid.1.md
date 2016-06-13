@@ -12,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Check *validated-identity* received by *identity-confirm-global*
+Checks [*validated-identity*](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity) received by *identity-confirm-global*
 
 OPTIONS
 =======
@@ -24,7 +24,7 @@ OPTIONS
          (required)  Validated identity (see 'virgil identity-confirm-global')
 
         -V,  --VERBOSE
-         Show detailed information
+         Shows detailed information.
 
         --,  --ignore_rest
          Ignores the rest of the labeled arguments following this flag.
@@ -38,7 +38,7 @@ OPTIONS
 RETURN VALUE
 ============
 
-On success, "true" is returned else "false"
+On success, "true" is returned else "false".
 
 EXAMPLES
 ========
