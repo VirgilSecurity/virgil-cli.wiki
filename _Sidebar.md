@@ -9,6 +9,7 @@
     - [keygen](virgil-keygen.1)
     - [key2pub](virgil-key2pub.1)
     - [exhash](virgil-exhash.1)
+    - [config](virgil-config.1)
 
 * Identity:
     - [identity-verify](virgil-identity-verify.1)
