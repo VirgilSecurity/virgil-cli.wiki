@@ -84,7 +84,7 @@ EXAMPLES
 2.  Identity confirmation with requests number limit = 10 and time
     validity limit = 60:
 
-        virgil identity-confirm-global -d email:alice@gmail.com -o validated-identity.txt -l 60 -c 10
+        virgil identity-confirm-global -d email:alice@gmail.com -o validated-identity.txt -t 60 -c 10
 
 3.  Identity confirmation with requests number limit = 2 and time
     validity limit = 3600:
