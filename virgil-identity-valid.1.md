@@ -1,8 +1,7 @@
 NAME
 ====
 
-**identity-validate** -- check *validated-identity* received by
-*identity-confirm-global*
+**identity-validate** -- check *validated-identity* received by *identity-confirm-global*
 
 SYNOPSIS
 ========
@@ -48,5 +47,6 @@ EXAMPLES
 SEE ALSO
 ========
 
-virgil(1)  
-identity-confirm-global(1)
+virgil(1)
+virgil-config(1)
+virgil-identity-confirm-global(1)

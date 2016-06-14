@@ -1,7 +1,7 @@
 NAME
 ====
 
-**key2pub** -- get a public key from the Private Key Service.
+**key2pub** -- get a public key from the Private Key Service
 
 SYNOPSIS
 ========
@@ -23,7 +23,7 @@ OPTIONS
          Public key. If omitted, stdout is used.
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for private key encryption.
+         Private Key Password.
 
         -V,  --VERBOSE
          Shows detailed information.
@@ -48,5 +48,6 @@ EXAMPLES
 SEE ALSO
 ========
 
-virgil(1)  
-keygen(1)
+virgil(1)
+virgil-config(1)
+virgil-keygen(1)

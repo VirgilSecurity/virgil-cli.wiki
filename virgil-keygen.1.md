@@ -18,16 +18,11 @@ The utility allows you to generate an Elliptic Curve private key or an RSA priva
 
 OPTIONS
 =======
-> *Don't like how it is formatted - one big block*
 
         -o <file>,  --out <file>
          Private key. If omitted, stdout is used.
 
-        -a <bp256r1|bp384r1|bp512r1|secp192r1|secp224r1|secp256r1|secp384r1
-          |secp521r1|secp192k1|secp224k1|secp256k1|ed25519|rsa3072|rsa4096
-          |rsa8192>,  --algorithm <bp256r1|bp384r1|bp512r1|secp192r1|secp224r1
-          |secp256r1|secp384r1|secp521r1|secp192k1|secp224k1|secp256k1|ed25519
-          |rsa3072|rsa4096|rsa8192>
+        -a <alg>,  --algorithm <alg>
          Generate an Elliptic Curve key or an RSA key with one of the following
          options:
 
@@ -53,7 +48,7 @@ OPTIONS
 
             * secp256k1 - 256-bits "Koblitz" curve;
 
-            * ed25519 - Curve25519 (default);
+            * curve25519 - Curve25519 (default);
 
             * rsa3072 - 3072-bits "RSA" key;
 
@@ -102,5 +97,6 @@ EXAMPLES
 SEE ALSO
 ========
 
-virgil(1)  
-key2pub(1)
+virgil(1)
+virgil-config(1)
+virgil-key2pub(1)

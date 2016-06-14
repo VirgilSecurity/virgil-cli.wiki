@@ -1,7 +1,7 @@
 NAME
 ====
 
-**sign** -- sign data.
+**sign** -- sign data
 
 SYNOPSIS
 ========
@@ -12,10 +12,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-The utility allows you to sign data with a provided user's [private key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-key).
+The utility allows you to sign data with a provided user's [private key](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-key)
 
 OPTIONS
 =======
+
         -i <file>,  --in <file>
          Data to be signed. If omitted, stdin is used.
 
@@ -26,7 +27,7 @@ OPTIONS
          (required)  Signer's private key.
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for private key encryption.
+         Private Key Password.
 
         -V,  --VERBOSE
          Shows detailed information.
@@ -50,5 +51,6 @@ EXAMPLES
 SEE ALSO
 ========
 
-virgil(1)  
-verify(1)
+virgil(1)
+virgil-config(1)
+virgil-verify(1)

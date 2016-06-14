@@ -1,8 +1,7 @@
 NAME
 ====
 
-**identity-confirm-private** -- generate validation token based on
-application's private key.
+**identity-confirm-private** -- generate validation token based on application's private key.
 
 SYNOPSIS
 ========
@@ -14,15 +13,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-Provides helper methods to generate validation token based on
-application's private key. It is required for the following operations:
+Provides helper methods to generate validation token based on application's private key. It is required for the following operations:
 
-1.  Create [a private Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-virgil-card) with [a confirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity). See 'virgil
-    card-create-private';
-2.  Revoke a private Virgil Card, a group of Cards. See 'virgil
-    card-revoke-private', 'virgil public-key-revoke-private';
-3.  Get a private key from the Private Keys Service. See
-    'virgil private-key-get'.
+1.  Create [a Private Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#private-virgil-card) with [a confirmed Identity](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#confirmed-identity). See 'virgil-card-create-private(1)';
+2.  Revoke a Private Virgil Card, a group of Cards. See `virgil-card-revoke-private(1)`, `virgil-public-key-revoke-private(1)`;
+3.  Get a private key from the Private Keys Service. See `virgil-private-key-get(1)`.
 
 OPTIONS
 =======
@@ -31,13 +26,13 @@ OPTIONS
          A Validation-token. If omitted, stdout is used.
 
         -d <arg>,  --identity <arg>
-         (required)  Identity value.
+         (required)  Identity value
 
         -t <arg>,  --identity-type <arg>
-         (required)  Identity type.
+         (required)  Identity type
 
         --app-key <file>
-         (required)  Application Private key.
+         (required)  Application Private key
 
         --app-key-password <arg>
          Password to be used for Application Private Key encryption.
@@ -70,7 +65,7 @@ On success, *validated identity model*:
             "validation_token": *validation_token*
         }
 
-2.  Obfuscated identity (see 'virgil hash') value and identity type
+2.  Obfuscated identity ( see **virgil-exhash**(1) ) value and identity type
 
         -d, --identity = "xSf79dt6Bl6/WwHmO/KrIlaWrUxX2GLV7l7Jo+SCZSqT48Cq6mMWNDTkUPeMp82r"
         -t, --identity-type = "WHTbiO4KeZUYC4tm5DWVJfacwdlmLkJZnhJKbMCFAdjC0hSkdHs3EnIWlPt+Lnni"
@@ -90,14 +85,15 @@ EXAMPLES
 
         virgil identity-confirm-private -d alice@domain.com -t email -o validated-identity-private.txt --app-key application-private.key
 
-2.  Generate a validation token with obfuscated identity:
+2.  Generate validation-token with obfuscated identity:
 
         virgil identity-confirm-private -d <obfuscate_value> -t <obfuscate_type> -o validated-identity-private.txt --app-key application-private.key
 
 SEE ALSO
 ========
 
-virgil(1)  
-card-create-private(1)  
-card-revoke-private(1)  
-private-key-get(1)
+virgil(1)
+virgil-config(1)
+virgil-card-create-private(1)
+virgil-card-revoke-private(1)
+virgil-private-key-get(1)

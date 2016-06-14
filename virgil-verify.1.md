@@ -1,7 +1,7 @@
 NAME
 ====
 
-**verify** -- verify data and signature.
+**verify** -- verify data and signature
 
 SYNOPSIS
 ========
@@ -39,7 +39,7 @@ OPTIONS
             * if id, then <value> - recipient's UUID associated with a Virgil Card
          identifier;
 
-            * if vcard, then <value> - recipient's Virgil Card/Cards file
+            * if vcard, then <value> - recipient's Virgil Card(s) file
 
               stored locally;
 
@@ -69,5 +69,6 @@ EXAMPLES
 SEE ALSO
 ========
 
-virgil(1)  
-sign(1)
+virgil(1)
+virgil-config(1)
+virgil-sign(1)

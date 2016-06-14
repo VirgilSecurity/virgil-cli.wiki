@@ -1,7 +1,7 @@
 NAME
 ====
 
-**card-revoke-global** -- revoke a global Virgil Card from the Keys Service.
+**card-revoke-global** -- revoke a Global Virgil Card from the Keys Service.
 
 SYNOPSIS
 ========
@@ -12,7 +12,7 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-The utility allows you to revoke a global Virgil Card from the Keys Service.
+The utility allows you to revoke a Global Virgil Card from the Keys Service.
 
 OPTIONS
 =======
@@ -24,14 +24,15 @@ OPTIONS
          (OR required)  Validated identity (see 'virgil
          identity-confirm-global')
 
+
         -a <arg>,  --card-id <arg>
-         (required)  Virgil Card identifier.
+         (required)  Virgil Card identifier
 
         -k <file>,  --key <file>
-         (required)  Private key.
+         (required)  Private key
 
         -p <arg>,  --private-key-password <arg>
-         Password to be used for private key encryption.
+         Private Key Password.
 
         -V,  --VERBOSE
          Shows detailed information.
@@ -48,17 +49,18 @@ OPTIONS
 EXAMPLES
 ========
 
-1.  Revoke [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card):
+1.  Revoke [a Global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card):
 
         virgil card-revoke-global -a <card_id> -f validated-identities.txt -k private.key
 
-2.  Revoke [a global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card). After entering your email confirmation code will be sent to you, you have to enter it to revoke card. 
+2.  Revoke [a Global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card). After entering your email confirmation code will be sent to you, you have to enter it to revoke card:
 
         virgil card-revoke-global -a <card_id> -d alice@domain.com -k alice/private.key
 
 SEE ALSO
 ========
 
-virgil(1)  
-card-create-global(1)  
-public-key-revoke(1)
+virgil(1)
+virgil-config(1)
+virgil-card-create-global(1)
+virgil-public-key-revoke-global(1)
