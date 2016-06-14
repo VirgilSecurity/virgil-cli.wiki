@@ -88,8 +88,8 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
         virgil sign -i plain.txt -o plain.txt.sign -k alice/private.key
 
 ### Verify:
- 
-- Bob verifies *plain.txt.sign*. 
+
+- Bob verifies *plain.txt.sign*.
 - He must have Alice's Virgil Card to verify the signature.
 
         mkdir alice-domain
@@ -121,7 +121,7 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
 ## Sign and verify data
 
 ### Sign:
- 
+
 - Alice signs *plain.txt* before passing it to Bob.
 - Alice's private key is used to create a signature.
 
@@ -129,7 +129,7 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
 
 ### Verify:
 
-- Bob verifies *plain.txt.sign*. 
+- Bob verifies *plain.txt.sign*.
 - He need's Alice's public key to verify the signature.
 
         virgil verify -i plain.txt -s plain.txt.sign -r pubkey:alice/public.key
@@ -162,10 +162,6 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
 1.   Go to the project's folder.
 
             cd virgil-cli
-
-1.   Checkout specific branch.
-
-            git checkout release
 
 1.   Create folder for the build purposes and go to it.
 
@@ -200,10 +196,6 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
 1.   Go to the project's folder.
 
             cd virgil-cli
-
-1.   Checkout specific branch.
-
-            git checkout release
 
 1.   Create folder for the build purposes and go to it.
 
