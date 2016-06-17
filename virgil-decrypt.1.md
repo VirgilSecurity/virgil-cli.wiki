@@ -55,7 +55,7 @@ OPTIONS
 
             * if private, then set type:value for searching Private Virgil Card(s).
 
-         For example: private:email:<obfuscator_email>. ( obfiscator - see
+         For example: private:email:<obfuscator_email> (obfuscator - see
          'virgil hash')
 
 
