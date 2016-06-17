@@ -16,6 +16,8 @@ The utility allows you to encrypt data with a password or a combination of [publ
 
 `recipient-id` is an identifier which will be associated with the public key. If a *sender* has [a Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#virgil-card), his recipient-id is the Card's id. Public key is saved in the Card.
 
+Please note that you will need a provided password or a provided combination of `private key` + `recipient-id` for decryption.
+
 OPTIONS
 =======
 
