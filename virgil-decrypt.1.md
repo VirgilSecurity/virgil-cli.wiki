@@ -12,9 +12,11 @@ SYNOPSIS
 DESCRIPTION
 ===========
 
-The utility allows you to decrypt data with a provided password or a provided comination of private key + `recipient-id`.
+The utility allows you to decrypt data with a provided password or a provided combination of private key + `recipient-id`.
 
 `recipient-id` is an identifier which is associated with the public key. If a *sender* has a Virgil Card, his `recipient-id` is his Card's id.
+
+Please note that you will need a password or a combination of `public key` + [`recipient-id`](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#recipients-identifier) for encryption.
 
 OPTIONS
 =======
