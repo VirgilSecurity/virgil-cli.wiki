@@ -169,7 +169,7 @@ A Virgil Card is the main entity of the Keys Service, it includes the informatio
 
 1.   Configure, build and install.
 
-            cmake .. && make -j4 && sudo make install
+            cmake .. && make -j4 && make install
 
 1.   Check installation.
 
