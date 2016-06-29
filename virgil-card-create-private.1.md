@@ -66,7 +66,7 @@ EXAMPLES
 
 1.  Create a Private Virgil Card with a confirmed Identity:
 
-        virgil card-create-private -f alice/validated_identity.txt --public-key public.key -k alice/private.key -o alice/my_card.vcard
+        virgil card-create-private -f alice/validated_identity.txt --public-key alice/public.key -k alice/private.key -o alice/my_card.vcard
 
 2.  Create a connection with an already existing a Private Virgil Card with a confirmed Identity by public-key-id:
 
