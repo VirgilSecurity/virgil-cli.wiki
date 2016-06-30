@@ -17,7 +17,9 @@ Revoke a group of Global Virgil Cards from the Public Keys Service connected by 
 OPTIONS
 =======
 
--f <file>, --validated-identity <file> (accepted multiple times) (OR required) Validated Identity, see 'virgil identity-confirm-global' -- OR -- -d <arg>, --identity <arg> (accepted multiple times) (OR required) Identity user, for example: -d email:alice@domain.com
+-f <file>, --validated-identity <file> (accepted multiple times) (OR required) Validated Identity, see 'virgil identity-confirm-global'
+ -- OR -- 
+-d <arg>, --identity <arg> (accepted multiple times) (OR required) Identity user, for example: -d email:alice@domain.com
 
 -e <arg>, --public-key-id <arg> (required) Public Key identifier
 
