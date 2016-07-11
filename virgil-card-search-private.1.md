@@ -21,10 +21,10 @@ OPTIONS
          Folder where Virgil Cards will be saved.
 
         -d <arg>,  --identity <arg>
-         (required)  Identity value or obfuscated identity value (see 'virgil hash')
+         (required)  Identity value or obfuscated identity value (see 'virgil exhash')
 
         -t <arg>,  --identity-type <arg>
-         (required)  Identity type or obfuscated identity type (see 'virgil hash')
+         (required)  Identity type or obfuscated identity type (see 'virgil exhash')
 
         -u,  --unconfirmed
          Includes unconfirmed identities into Cards search.
