@@ -1,7 +1,7 @@
 NAME
 ====
 
-**card-search-global** -- search for [a Global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card) from the Virgil K
+**card-search-global** -- search for [a Global Virgil Card](https://github.com/VirgilSecurity/virgil/wiki/Virgil-Glossary#global-virgil-card) from the Virgil Keys Service
 
 SYNOPSIS
 ========
